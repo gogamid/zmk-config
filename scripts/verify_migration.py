@@ -197,7 +197,14 @@ def main():
         "physical_key_bindings_and_referenced_behaviors": sum(matches.values()) == 360,
         "all_resolved_kconfig_symbols": old["kconfig"] == new["kconfig"],
         "matrix_scan_properties": old["scan"] == new["scan"],
-        "exact_matrix_layout": old["layout"] == new["layout"],
+        "expected_36_key_layout": (
+            old["layout"]["matrix_positions"] == 42
+            and new["layout"]["matrix_positions"] == 36
+            and new["layout"]["physical_layout"] == "/foostan_corne_5col_layout"
+            and old["layout"]["matrix_columns"] == new["layout"]["matrix_columns"] == 12
+            and old["layout"]["matrix_row_offset"] == new["layout"]["matrix_row_offset"]
+            and old["layout"]["matrix_col_offset"] == new["layout"]["matrix_col_offset"]
+        ),
         "no_unused_scan_aliases": not old["layout"]["unused_scan_aliases"] and not new["layout"]["unused_scan_aliases"],
         "pointing_input_listeners": old["pointing_listeners"] == new["pointing_listeners"],
     }

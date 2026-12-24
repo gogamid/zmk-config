@@ -2,7 +2,7 @@ name: Verify Miryoku migration
 on:
   workflow_dispatch:
   push:
-    branches: [verify-migration]
+    branches: [simplify-36-keys]
 
 permissions:
   contents: read
