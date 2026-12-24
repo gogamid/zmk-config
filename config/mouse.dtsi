@@ -9,10 +9,5 @@
     delay-ms = <0>;
 };
 
-// Previous Miryoku scroll acceleration overrides were commented out.
-// Keep the upstream defaults explicit here for future tuning.
-&msc {
-    acceleration-exponent = <0>;
-    time-to-max-speed-ms = <300>;
-    delay-ms = <0>;
-};
+// Miryoku leaves scroll timing and acceleration at upstream defaults.
+// Do not override &msc; mouse_speed.h still sets its scroll velocity.
