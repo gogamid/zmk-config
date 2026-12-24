@@ -40,7 +40,9 @@ jobs:
           west update --fetch-opt=--filter=tree:0
           west zephyr-export
           git -C zmk rev-parse HEAD
-          west manifest --freeze > "$RUNNER_TEMP/resolved-west.yml"
+          west list --format '{name} {revision} {path}' > "$RUNNER_TEMP/resolved-west.yml"
+          # Optional projects may be intentionally uncloned. Record actual HEADs of present projects.
+          west forall -c 'git rev-parse HEAD' >> "$RUNNER_TEMP/resolved-west.yml"
       - name: Build original and native using the same workspace
         shell: bash
         run: |
