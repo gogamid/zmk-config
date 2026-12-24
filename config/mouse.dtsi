@@ -1,0 +1,18 @@
+// Layout and behavior design derived from Miryoku ZMK (Copyright 2021–2023 Manna Harbour).
+// https://github.com/manna-harbour/miryoku
+// Based on gogamid/miryoku_zmk at 686232375309283f9daf146d1f9a849655069bb0.
+
+// Cursor acceleration, matching the original configuration.
+&mmv {
+    acceleration-exponent = <1>;
+    time-to-max-speed-ms = <600>;
+    delay-ms = <0>;
+};
+
+// Previous Miryoku scroll acceleration overrides were commented out.
+// Keep the upstream defaults explicit here for future tuning.
+&msc {
+    acceleration-exponent = <0>;
+    time-to-max-speed-ms = <300>;
+    delay-ms = <0>;
+};

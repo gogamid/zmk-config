@@ -1,3 +1,32 @@
 # Chocofi ZMK configuration
 
-Personal native ZMK configuration for a 36-key Chocofi with nice!nano v2.
+Native ZMK baseline for a 36-key Chocofi with nice!nano v2 on each half.
+Based on [Miryoku ZMK](https://github.com/manna-harbour/miryoku_zmk) (Copyright 2021–2023 Manna Harbour) and [the previous personal configuration](https://github.com/gogamid/miryoku_zmk/tree/686232375309283f9daf146d1f9a849655069bb0). No Miryoku wrapper or external behavior modules are required.
+
+## Configuration
+
+- `config/corne.keymap`: all ten layers, exactly 36 bindings each, in physical order. Colemak-DH, flipped hands, linear Vim-style navigation, QWERTY Extra, Tap, Button, Mouse, Media, Num, Sym and Fun.
+- `config/custom_behaviors.dtsi`: 175 ms tap-preferred home-row mods and layer-taps, persistent layer guards, Bluetooth clear shortcuts, Caps Word and output selection.
+- `config/mouse_speed.h`: maximum movement and scroll velocities.
+- `config/mouse.dtsi`: native ZMK cursor and scroll acceleration.
+- `config/corne.conf`: sleep, keyboard name, pointing and smooth scrolling.
+- `config/west.yml`: upstream ZMK commit pin.
+- `build.yaml`: Corne left/right and optional settings reset.
+
+The five-column Corne physical layout selects the 36 populated switch positions. The previous firmware used the six-column Corne map with unused outer positions. No custom hardware wiring is assumed.
+
+## Layer access
+
+Left thumbs (outer to inner): Delete/Fun, Backspace/Num, Enter/Sym.
+Right thumbs (inner to outer): Tab/Mouse, Space/Nav, Escape/Media.
+Hold Z or slash for Button. Hold a thumb to enter its layer temporarily. Double tap the corresponding persistent layer key to lock it. Double tap Base (physical P in right-hand functional layers, L in left-hand functional layers) to return. Tap layer retains the original no-hold behavior; reset the keyboard to exit if locked there.
+
+## Build and flash
+
+Use the Build ZMK firmware workflow in GitHub Actions on main. Download the firmware archive only after both halves build successfully. Flash chocofi_left.uf2 to the left controller and chocofi_right.uf2 to the right controller in UF2 bootloader mode. Keep a working copy of the old firmware. Do not flash settings_reset for routine upgrades; it clears saved settings and pairings. If pairing fails, consult the official ZMK split troubleshooting guide before resetting.
+
+## Validation
+
+Test base typing, all eight home-row modifiers, thumb hold/tap, persistent layer return, macOS clipboard commands, mouse movement, all mouse buttons and scrolling, media controls, USB/BLE output and Bluetooth profiles. RGB and external power remain mapped as in the original; their effects depend on hardware support. This baseline does not add AeroSpace shortcuts or alter the key assignments for optimization.
+
+See [ZMK keymaps](https://zmk.dev/docs/keymaps), [mouse emulation](https://zmk.dev/docs/keymaps/behaviors/mouse-emulation) and [configuration](https://zmk.dev/docs/config).

@@ -1,0 +1,161 @@
+// Layout and behavior design derived from Miryoku ZMK (Copyright 2021–2023 Manna Harbour).
+// https://github.com/manna-harbour/miryoku
+// Based on gogamid/miryoku_zmk at 686232375309283f9daf146d1f9a849655069bb0.
+
+/ {
+    behaviors {
+        // Original 175 ms tap-preferred timing.
+        hm: home_row_mod {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            tapping-term-ms = <175>;
+            flavor = "tap-preferred";
+            bindings = <&kp>, <&kp>;
+        };
+
+        layer_tap: miryoku_layer_tap {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            tapping-term-ms = <175>;
+            flavor = "tap-preferred";
+            bindings = <&mo>, <&kp>;
+        };
+
+        // Single tap does nothing; double tap selects a persistent layer.
+        lock_base: lock_base {
+            compatible = "zmk,behavior-tap-dance";
+            #binding-cells = <0>;
+            tapping-term-ms = <175>;
+            bindings = <&none>, <&to BASE>;
+        };
+
+        lock_extra: lock_extra {
+            compatible = "zmk,behavior-tap-dance";
+            #binding-cells = <0>;
+            tapping-term-ms = <175>;
+            bindings = <&none>, <&to EXTRA>;
+        };
+
+        lock_tap: lock_tap {
+            compatible = "zmk,behavior-tap-dance";
+            #binding-cells = <0>;
+            tapping-term-ms = <175>;
+            bindings = <&none>, <&to TAP>;
+        };
+
+        lock_nav: lock_nav {
+            compatible = "zmk,behavior-tap-dance";
+            #binding-cells = <0>;
+            tapping-term-ms = <175>;
+            bindings = <&none>, <&to NAV>;
+        };
+
+        lock_mouse: lock_mouse {
+            compatible = "zmk,behavior-tap-dance";
+            #binding-cells = <0>;
+            tapping-term-ms = <175>;
+            bindings = <&none>, <&to MOUSE>;
+        };
+
+        lock_media: lock_media {
+            compatible = "zmk,behavior-tap-dance";
+            #binding-cells = <0>;
+            tapping-term-ms = <175>;
+            bindings = <&none>, <&to MEDIA>;
+        };
+
+        lock_num: lock_num {
+            compatible = "zmk,behavior-tap-dance";
+            #binding-cells = <0>;
+            tapping-term-ms = <175>;
+            bindings = <&none>, <&to NUM>;
+        };
+
+        lock_sym: lock_sym {
+            compatible = "zmk,behavior-tap-dance";
+            #binding-cells = <0>;
+            tapping-term-ms = <175>;
+            bindings = <&none>, <&to SYM>;
+        };
+
+        lock_fun: lock_fun {
+            compatible = "zmk,behavior-tap-dance";
+            #binding-cells = <0>;
+            tapping-term-ms = <175>;
+            bindings = <&none>, <&to FUN>;
+        };
+
+        caps_or_word: caps_or_word {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&caps_word>, <&kp CAPS>;
+            mods = <(MOD_LSFT | MOD_RSFT)>;
+        };
+
+        output_select: output_select {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&out OUT_TOG>, <&out OUT_USB>;
+            mods = <(MOD_LSFT | MOD_RSFT)>;
+        };
+
+        // Shift + profile selects and clears that profile.
+        bt_profile_0: bt_profile_0 {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&bt BT_SEL 0>, <&clear_profile_0>;
+            mods = <(MOD_LSFT | MOD_RSFT)>;
+        };
+
+        bt_profile_1: bt_profile_1 {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&bt BT_SEL 1>, <&clear_profile_1>;
+            mods = <(MOD_LSFT | MOD_RSFT)>;
+        };
+
+        bt_profile_2: bt_profile_2 {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&bt BT_SEL 2>, <&clear_profile_2>;
+            mods = <(MOD_LSFT | MOD_RSFT)>;
+        };
+
+        bt_profile_3: bt_profile_3 {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&bt BT_SEL 3>, <&clear_profile_3>;
+            mods = <(MOD_LSFT | MOD_RSFT)>;
+        };
+    };
+
+    macros {
+        clear_profile_0: clear_profile_0 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <0>;
+            bindings = <&bt BT_SEL 0 &bt BT_CLR>;
+        };
+
+        clear_profile_1: clear_profile_1 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <0>;
+            bindings = <&bt BT_SEL 1 &bt BT_CLR>;
+        };
+
+        clear_profile_2: clear_profile_2 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <0>;
+            bindings = <&bt BT_SEL 2 &bt BT_CLR>;
+        };
+
+        clear_profile_3: clear_profile_3 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <0>;
+            bindings = <&bt BT_SEL 3 &bt BT_CLR>;
+        };
+    };
+};
