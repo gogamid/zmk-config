@@ -197,10 +197,15 @@ def main():
         "physical_key_bindings_and_referenced_behaviors": sum(matches.values()) == 360,
         "all_resolved_kconfig_symbols": old["kconfig"] == new["kconfig"],
         "matrix_scan_properties": old["scan"] == new["scan"],
+        "exact_matrix_layout": old["layout"] == new["layout"],
+        "no_unused_scan_aliases": not old["layout"]["unused_scan_aliases"] and not new["layout"]["unused_scan_aliases"],
         "pointing_input_listeners": old["pointing_listeners"] == new["pointing_listeners"],
     }
     for section in ("actions", "kconfig", "scan", "pointing_listeners"):
-        (args.out / f"{section}.diff").write_text(diff(old[section], new[section]))
+        delta = diff(old[section], new[section])
+        (args.out / f"{section}.diff").write_text(delta)
+        if delta:
+            print(f"\n--- {section} ---\n{delta}")
     result = {
         "half": args.half, "matches_by_layer": matches,
         "matched_bindings": sum(matches.values()), "checks": checks,

@@ -66,6 +66,7 @@ jobs:
             done
           done
           if test -f "$RUNNER_TEMP/resolved-west.yml"; then cp "$RUNNER_TEMP/resolved-west.yml" verification-output/; fi
+          if test -f "$RUNNER_TEMP/new-build/zephyr/zmk.uf2"; then cp "$RUNNER_TEMP/new-build/zephyr/zmk.uf2" "verification-output/chocofi_$HALF.uf2"; fi
       - uses: actions/upload-artifact@v7
         if: always()
         with:

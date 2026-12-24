@@ -5,7 +5,7 @@ Based on [Miryoku ZMK](https://github.com/manna-harbour/miryoku_zmk) (Copyright 
 
 ## Configuration
 
-- `config/corne.keymap`: all ten layers, exactly 36 bindings each, in physical order. Colemak-DH, flipped hands, linear Vim-style navigation, QWERTY Extra, Tap, Button, Mouse, Media, Num, Sym and Fun.
+- `config/corne.keymap`: all ten layers, 36 physical key bindings and six inert outer positions each. Colemak-DH, flipped hands, linear Vim-style navigation, QWERTY Extra, Tap, Button, Mouse, Media, Num, Sym and Fun.
 - `config/custom_behaviors.dtsi`: 175 ms tap-preferred home-row mods and layer-taps, persistent layer guards, Bluetooth clear shortcuts, Caps Word and output selection.
 - `config/mouse_speed.h`: maximum movement and scroll velocities.
 - `config/mouse.dtsi`: native ZMK cursor and scroll acceleration.
@@ -13,7 +13,7 @@ Based on [Miryoku ZMK](https://github.com/manna-harbour/miryoku_zmk) (Copyright 
 - `config/west.yml`: upstream ZMK commit pin.
 - `build.yaml`: Corne left/right and optional settings reset.
 
-The five-column Corne physical layout selects the 36 populated switch positions. The previous firmware used the six-column Corne map with unused outer positions. No custom hardware wiring is assumed.
+The original six-column Corne matrix is retained exactly. Each of the six unpopulated outer positions is bound to &none. This preserves the original 42 logical positions and avoids scan aliases. The keyboard still has 36 physical switches.
 
 ## Layer access
 
