@@ -2,7 +2,7 @@ name: Build ZMK firmware
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [main, test-zmk-v0.3.0]
     paths:
       - 'config/**'
       - build.yaml
@@ -16,4 +16,4 @@ permissions:
   contents: read
 jobs:
   build:
-    uses: zmkfirmware/zmk/.github/workflows/build-user-config.yml@603bc3c75759ae59ead26d7e772f91157833a2e8
+    uses: zmkfirmware/zmk/.github/workflows/build-user-config.yml@v0.3.0

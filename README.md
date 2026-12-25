@@ -10,7 +10,7 @@ Based on [Miryoku ZMK](https://github.com/manna-harbour/miryoku_zmk) (Copyright 
 - `config/mouse_speed.h`: maximum movement and scroll velocities.
 - `config/mouse.dtsi`: native ZMK cursor and scroll acceleration.
 - `config/corne.conf`: sleep, keyboard name, pointing and smooth scrolling.
-- `config/west.yml`: upstream ZMK commit pin.
+- `config/west.yml`: upstream ZMK release pin (`v0.3.0`).
 - `build.yaml`: Corne left and right firmware.
 
 The five-column physical layout exposes exactly 36 positions. The electrical matrix retains its original 12-column stride and split offsets to prevent scan aliases. No GPIO wiring changes are made.
@@ -23,7 +23,7 @@ Z, X, Dot and slash are ordinary keys. Dedicated Right Alt bindings are removed;
 
 ## Build and flash
 
-Use the Build ZMK firmware workflow in GitHub Actions on main. Download the firmware archive only after both halves build successfully. Flash chocofi_left.uf2 to the left controller and chocofi_right.uf2 to the right controller in UF2 bootloader mode. Keep a working copy of the old firmware. The settings-reset firmware is not built by default. If pairing fails and a reset is necessary, temporarily add a `settings_reset` shield build for `nice_nano//zmk` or follow the official ZMK split troubleshooting guide. A settings reset clears saved settings and pairings.
+Use the Build ZMK firmware workflow in GitHub Actions on main. Download the firmware archive only after both halves build successfully. Flash chocofi_left.uf2 to the left controller and chocofi_right.uf2 to the right controller in UF2 bootloader mode. Keep a working copy of the old firmware. The settings-reset firmware is not built by default. If pairing fails and a reset is necessary, temporarily add a `settings_reset` shield build for `nice_nano_v2` or follow the official ZMK split troubleshooting guide. A settings reset clears saved settings and pairings.
 
 ## Validation
 
