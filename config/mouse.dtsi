@@ -10,5 +10,4 @@
     trigger-period-ms = <8>;
 };
 
-// Scroll acceleration stays at native ZMK defaults (uniform speed).
-// Do not override &msc; mouse_speed.h sets its scroll velocity.
+// Scrolling uses ZMK's default speed and timing.
