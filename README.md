@@ -9,7 +9,11 @@ Based on [Miryoku ZMK](https://github.com/manna-harbour/miryoku_zmk) (Copyright 
 
 [Try the interactive keyboard](https://gogamid.github.io/#keyboard) · [Download a tested firmware release](https://github.com/gogamid/zmk-config/releases)
 
-Run `python3 tools/keymap.py` (Python 3.10+) after changing bindings. It reads the flat binding lists in `config/corne.keymap` and writes the SVG and `docs/keymap.json` together. Use `python3 tools/keymap.py --site ../gogamid.github.io` to also refresh `assets/keymap.json` in a checkout of the homepage. Commit the generated files in each repository. The website reads the JSON directly; binding changes require no JavaScript rebuild. Add labels in `tools/keymap.py` when introducing new behaviors.
+`python3 tools/keymap.py` (Python 3.10+) reads the flat binding lists in `config/corne.keymap` and writes the SVG and `docs/keymap.json` together. Add labels in `tools/keymap.py` when introducing new behaviors.
+
+To regenerate and stage both files automatically, run `ln -s ../../tools/pre-commit .git/hooks/pre-commit` once in a regular clone with no existing pre-commit hook. Stage keymap edits with `git add` and use `git commit` without a path list. Otherwise, run the generator manually and commit both outputs.
+
+The published homepage reads the JSON from `main`. To refresh its local fallback as well, run `python3 tools/keymap.py --site ../gogamid.github.io` against a homepage checkout containing `keyboard-source.js` and commit `assets/keymap.json` there.
 
 ## Configuration
 
