@@ -7,8 +7,8 @@ Based on [Miryoku ZMK](https://github.com/manna-harbour/miryoku_zmk) (Copyright 
 
 - `config/corne.keymap`: all eight layers, exactly 36 physical key bindings each. Colemak-DH, flipped hands, linear Vim-style navigation, Tap, Mouse, Media, Num, Sym and Fun.
 - `config/custom_behaviors.dtsi`: 175 ms tap-preferred home-row mods and layer-taps, Base/Tap guards and native layer toggles, Bluetooth clear shortcuts, Caps Word and output selection.
-- `config/mouse_speed.h`: maximum cursor velocity.
-- `config/mouse.dtsi`: cursor acceleration plus tap-once and hold-to-scroll behaviors.
+- `config/mouse_speed.h`: maximum movement and scroll velocities.
+- `config/mouse.dtsi`: ZMK cursor acceleration and native scroll defaults.
 - `config/corne.conf`: sleep, keyboard name and pointing.
 - `config/west.yml`: upstream ZMK commit pin.
 - `build.yaml`: Corne left and right firmware.
