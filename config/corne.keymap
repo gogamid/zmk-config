@@ -81,7 +81,7 @@
             bindings = <
                 &rgb_ug RGB_EFF         &rgb_ug RGB_HUI         &rgb_ug RGB_SAI         &rgb_ug RGB_BRI         &rgb_ug RGB_TOG           &none                   &lock_base              &none             &lock_tap               &bootloader
                 &kp C_PREV              &kp C_VOL_DN            &kp C_VOL_UP            &kp C_NEXT              &ext_power EP_TOG         &none                   &kp LSHFT               &kp LCTRL               &kp LALT                &kp LGUI
-                &bt_profile_0           &bt_profile_1           &bt_profile_2           &bt_profile_3           &output_select            &none                   &tog MEDIA             &none               &none                &none
+                &bt BT_SEL 0            &bt BT_SEL 1            &bt BT_SEL 2            &bt BT_SEL 3            &out OUT_TOG              &none                   &tog MEDIA              &none                   &none                   &clear_profile
                                                             &kp C_MUTE              &kp C_PP                &kp C_STOP                &none                   &none                   &none
             >;
         };

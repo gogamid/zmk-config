@@ -43,70 +43,11 @@
             mods = <(MOD_LSFT | MOD_RSFT)>;
         };
 
-        output_select: output_select {
-            compatible = "zmk,behavior-mod-morph";
+        clear_profile: clear_profile {
+            compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
-            bindings = <&out OUT_TOG>, <&out OUT_USB>;
-            mods = <(MOD_LSFT | MOD_RSFT)>;
-        };
-
-        // Shift + profile selects and clears that profile.
-        bt_profile_0: bt_profile_0 {
-            compatible = "zmk,behavior-mod-morph";
-            #binding-cells = <0>;
-            bindings = <&bt BT_SEL 0>, <&clear_profile_0>;
-            mods = <(MOD_LSFT | MOD_RSFT)>;
-        };
-
-        bt_profile_1: bt_profile_1 {
-            compatible = "zmk,behavior-mod-morph";
-            #binding-cells = <0>;
-            bindings = <&bt BT_SEL 1>, <&clear_profile_1>;
-            mods = <(MOD_LSFT | MOD_RSFT)>;
-        };
-
-        bt_profile_2: bt_profile_2 {
-            compatible = "zmk,behavior-mod-morph";
-            #binding-cells = <0>;
-            bindings = <&bt BT_SEL 2>, <&clear_profile_2>;
-            mods = <(MOD_LSFT | MOD_RSFT)>;
-        };
-
-        bt_profile_3: bt_profile_3 {
-            compatible = "zmk,behavior-mod-morph";
-            #binding-cells = <0>;
-            bindings = <&bt BT_SEL 3>, <&clear_profile_3>;
-            mods = <(MOD_LSFT | MOD_RSFT)>;
-        };
-    };
-
-    macros {
-        clear_profile_0: clear_profile_0 {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            wait-ms = <0>;
-            bindings = <&bt BT_SEL 0 &bt BT_CLR>;
-        };
-
-        clear_profile_1: clear_profile_1 {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            wait-ms = <0>;
-            bindings = <&bt BT_SEL 1 &bt BT_CLR>;
-        };
-
-        clear_profile_2: clear_profile_2 {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            wait-ms = <0>;
-            bindings = <&bt BT_SEL 2 &bt BT_CLR>;
-        };
-
-        clear_profile_3: clear_profile_3 {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            wait-ms = <0>;
-            bindings = <&bt BT_SEL 3 &bt BT_CLR>;
+            tapping-term-ms = <175>;
+            bindings = <&none>, <&bt BT_CLR>;
         };
     };
 };

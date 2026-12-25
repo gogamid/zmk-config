@@ -6,7 +6,7 @@ Based on [Miryoku ZMK](https://github.com/manna-harbour/miryoku_zmk) (Copyright 
 ## Configuration
 
 - `config/corne.keymap`: all eight layers, exactly 36 physical key bindings each. Colemak-DH, flipped hands, linear Vim-style navigation, Tap, Mouse, Media, Num, Sym and Fun.
-- `config/custom_behaviors.dtsi`: 175 ms tap-preferred home-row mods and layer-taps, Base/Tap guards and native layer toggles, Bluetooth clear shortcuts, Caps Word and output selection.
+- `config/custom_behaviors.dtsi`: 175 ms tap-preferred home-row mods and layer-taps, Base/Tap guards, Bluetooth clear protection and Caps Word.
 - `config/mouse_speed.h`: maximum cursor speed.
 - `config/mouse.dtsi`: ZMK cursor acceleration and native scroll defaults.
 - `config/corne.conf`: sleep, keyboard name and pointing.
@@ -20,6 +20,8 @@ The five-column physical layout exposes exactly 36 positions. The electrical mat
 Left thumbs (outer to inner): Delete/Fun, Backspace/Num, Enter/Sym.
 Right thumbs (inner to outer): Tab/Mouse, Space/Nav, Escape/Media.
 Z, X, Dot and slash are ordinary keys. Dedicated Right Alt bindings are removed; both home-row Alt modifiers remain Left Alt for use with EurKEY Next on macOS. Standard EurKEY on other platforms may require Right Alt. Hold a thumb to enter its layer temporarily. While holding a functional layer, tap its current-layer toggle (physical D for NUM/SYM/FUN or H for NAV/MOUSE/MEDIA), then release the thumb. Tap the same toggle again to unlock. Opposite-layer locks are removed. Double tap Base (physical P in right-hand functional layers, L in left-hand functional layers) to return. Tap layer retains the original no-hold behavior; reset the keyboard to exit if locked there.
+
+On Media, Z/X/C/D select Bluetooth profiles 0–3 and V toggles USB/Bluetooth output. Double-tap `/` to forget only the selected profile. A single tap does nothing.
 
 ## Build and flash
 
