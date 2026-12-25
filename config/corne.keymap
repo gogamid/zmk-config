@@ -12,15 +12,13 @@
 #include <dt-bindings/zmk/ext_power.h>
 
 #define BASE    0
-#define EXTRA   1
-#define TAP     2
-#define BUTTON  3
-#define NAV     4
-#define MOUSE   5
-#define MEDIA   6
-#define NUM     7
-#define SYM     8
-#define FUN     9
+#define TAP     1
+#define NAV     2
+#define MOUSE   3
+#define MEDIA   4
+#define NUM     5
+#define SYM     6
+#define FUN     7
 
 #include "custom_behaviors.dtsi"
 #include "mouse.dtsi"
@@ -43,17 +41,7 @@
             bindings = <
                 &kp Q                   &kp W                   &kp F                   &kp P                   &kp B                     &kp J                   &kp L                   &kp U                   &kp Y                   &kp SQT
                 &hm LGUI A              &hm LALT R              &hm LCTRL S             &hm LSHFT T             &kp G                     &kp M                   &hm LSHFT N             &hm LCTRL E             &hm LALT I              &hm LGUI O
-                &layer_tap BUTTON Z     &hm RALT X              &kp C                   &kp D                   &kp V                     &kp K                   &kp H                   &kp COMMA               &hm RALT DOT            &layer_tap BUTTON SLASH
-                                                            &layer_tap FUN DEL      &layer_tap NUM BSPC     &layer_tap SYM RET        &layer_tap MOUSE TAB    &layer_tap NAV SPACE    &layer_tap MEDIA ESC
-            >;
-        };
-
-        extra_layer {
-            display-name = "Extra";
-            bindings = <
-                &kp Q                   &kp W                   &kp E                   &kp R                   &kp T                     &kp Y                   &kp U                   &kp I                   &kp O                   &kp P
-                &hm LGUI A              &hm LALT S              &hm LCTRL D             &hm LSHFT F             &kp G                     &kp H                   &hm LSHFT J             &hm LCTRL K             &hm LALT L              &hm LGUI SQT
-                &layer_tap BUTTON Z     &hm RALT X              &kp C                   &kp V                   &kp B                     &kp N                   &kp M                   &kp COMMA               &hm RALT DOT            &layer_tap BUTTON SLASH
+                &kp Z     &hm RALT X              &kp C                   &kp D                   &kp V                     &kp K                   &kp H                   &kp COMMA               &hm RALT DOT            &kp SLASH
                                                             &layer_tap FUN DEL      &layer_tap NUM BSPC     &layer_tap SYM RET        &layer_tap MOUSE TAB    &layer_tap NAV SPACE    &layer_tap MEDIA ESC
             >;
         };
@@ -68,22 +56,12 @@
             >;
         };
 
-        button_layer {
-            display-name = "Button";
-            bindings = <
-                &kp LG(Z)               &kp LG(X)               &kp LG(C)               &kp LG(V)               &kp LS(LG(Z))             &kp LS(LG(Z))           &kp LG(V)               &kp LG(C)               &kp LG(X)               &kp LG(Z)
-                &kp LGUI                &kp LALT                &kp LCTRL               &kp LSHFT               &none                     &none                   &kp LSHFT               &kp LCTRL               &kp LALT                &kp LGUI
-                &kp LG(Z)               &kp LG(X)               &kp LG(C)               &kp LG(V)               &kp LS(LG(Z))             &kp LS(LG(Z))           &kp LG(V)               &kp LG(C)               &kp LG(X)               &kp LG(Z)
-                                                            &mkp MB3                &mkp MB1                &mkp MB2                  &mkp MB2                &mkp MB1                &mkp MB3
-            >;
-        };
-
         nav_layer {
             display-name = "Nav";
             bindings = <
-                &kp HOME                &kp PG_DN               &kp PG_UP               &kp END                 &kp INS                   &none                   &lock_base              &lock_extra             &lock_tap               &bootloader
+                &kp HOME                &kp PG_DN               &kp PG_UP               &kp END                 &kp INS                   &none                   &lock_base              &none             &lock_tap               &bootloader
                 &kp LEFT                &kp DOWN                &kp UP                  &kp RIGHT               &caps_or_word             &none                   &kp LSHFT               &kp LCTRL               &kp LALT                &kp LGUI
-                &kp LG(Z)               &kp LG(X)               &kp LG(C)               &kp LG(V)               &kp LS(LG(Z))             &none                   &lock_nav               &lock_num               &kp RALT                &none
+                &none               &none               &none               &none               &none             &none                   &lock_nav               &lock_num               &kp RALT                &none
                                                             &kp DEL                 &kp BSPC                &kp RET                   &none                   &none                   &none
             >;
         };
@@ -91,9 +69,9 @@
         mouse_layer {
             display-name = "Mouse";
             bindings = <
-                &msc SCRL_LEFT          &msc SCRL_DOWN          &msc SCRL_UP            &msc SCRL_RIGHT         &none                     &none                   &lock_base              &lock_extra             &lock_tap               &bootloader
+                &msc SCRL_LEFT          &msc SCRL_DOWN          &msc SCRL_UP            &msc SCRL_RIGHT         &none                     &none                   &lock_base              &none             &lock_tap               &bootloader
                 &mmv MOVE_LEFT          &mmv MOVE_DOWN          &mmv MOVE_UP            &mmv MOVE_RIGHT         &none                     &none                   &kp LSHFT               &kp LCTRL               &kp LALT                &kp LGUI
-                &kp LG(Z)               &kp LG(X)               &kp LG(C)               &kp LG(V)               &kp LS(LG(Z))             &none                   &lock_mouse             &lock_sym               &kp RALT                &none
+                &none               &none               &none               &none               &none             &none                   &lock_mouse             &lock_sym               &kp RALT                &none
                                                             &mkp MB3                &mkp MB1                &mkp MB2                  &none                   &none                   &none
             >;
         };
@@ -101,7 +79,7 @@
         media_layer {
             display-name = "Media";
             bindings = <
-                &rgb_ug RGB_EFF         &rgb_ug RGB_HUI         &rgb_ug RGB_SAI         &rgb_ug RGB_BRI         &rgb_ug RGB_TOG           &none                   &lock_base              &lock_extra             &lock_tap               &bootloader
+                &rgb_ug RGB_EFF         &rgb_ug RGB_HUI         &rgb_ug RGB_SAI         &rgb_ug RGB_BRI         &rgb_ug RGB_TOG           &none                   &lock_base              &none             &lock_tap               &bootloader
                 &kp C_PREV              &kp C_VOL_DN            &kp C_VOL_UP            &kp C_NEXT              &ext_power EP_TOG         &none                   &kp LSHFT               &kp LCTRL               &kp LALT                &kp LGUI
                 &bt_profile_0           &bt_profile_1           &bt_profile_2           &bt_profile_3           &output_select            &none                   &lock_media             &lock_fun               &kp RALT                &none
                                                             &kp C_MUTE              &kp C_PP                &kp C_STOP                &none                   &none                   &none
@@ -111,7 +89,7 @@
         num_layer {
             display-name = "Num";
             bindings = <
-                &bootloader             &lock_tap               &lock_extra             &lock_base              &none                     &kp LBKT                &kp N7                  &kp N8                  &kp N9                  &kp RBKT
+                &bootloader             &lock_tap               &none             &lock_base              &none                     &kp LBKT                &kp N7                  &kp N8                  &kp N9                  &kp RBKT
                 &kp LGUI                &kp LALT                &kp LCTRL               &kp LSHFT               &none                     &kp EQUAL               &kp N4                  &kp N5                  &kp N6                  &kp SEMI
                 &none                   &kp RALT                &lock_nav               &lock_num               &none                     &kp BSLH                &kp N1                  &kp N2                  &kp N3                  &kp GRAVE
                                                             &none                   &none                   &none                     &kp MINUS               &kp N0                  &kp DOT
@@ -121,7 +99,7 @@
         sym_layer {
             display-name = "Sym";
             bindings = <
-                &bootloader             &lock_tap               &lock_extra             &lock_base              &none                     &kp LBRC                &kp AMPS                &kp ASTRK               &kp LPAR                &kp RBRC
+                &bootloader             &lock_tap               &none             &lock_base              &none                     &kp LBRC                &kp AMPS                &kp ASTRK               &kp LPAR                &kp RBRC
                 &kp LGUI                &kp LALT                &kp LCTRL               &kp LSHFT               &none                     &kp PLUS                &kp DLLR                &kp PRCNT               &kp CARET               &kp COLON
                 &none                   &kp RALT                &lock_mouse             &lock_sym               &none                     &kp PIPE                &kp EXCL                &kp AT                  &kp HASH                &kp TILDE
                                                             &none                   &none                   &none                     &kp UNDER               &kp LPAR                &kp RPAR
@@ -131,10 +109,10 @@
         fun_layer {
             display-name = "Fun";
             bindings = <
-                &bootloader             &lock_tap               &lock_extra             &lock_base              &none                     &kp PSCRN               &kp F7                  &kp F8                  &kp F9                  &kp F12
-                &kp LGUI                &kp LALT                &kp LCTRL               &kp LSHFT               &none                     &kp SLCK                &kp F4                  &kp F5                  &kp F6                  &kp F11
-                &none                   &kp RALT                &lock_media             &lock_fun               &none                     &kp PAUSE_BREAK         &kp F1                  &kp F2                  &kp F3                  &kp F10
-                                                            &none                   &none                   &none                     &kp TAB                 &kp SPACE               &kp K_APP
+                &bootloader             &lock_tap               &none             &lock_base              &none                     &none               &kp F7                  &kp F8                  &kp F9                  &kp F12
+                &kp LGUI                &kp LALT                &kp LCTRL               &kp LSHFT               &none                     &none                &kp F4                  &kp F5                  &kp F6                  &kp F11
+                &none                   &kp RALT                &lock_media             &lock_fun               &none                     &none         &kp F1                  &kp F2                  &kp F3                  &kp F10
+                                                            &none                   &none                   &none                     &kp TAB                 &kp SPACE               &none
             >;
         };
     };

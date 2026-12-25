@@ -1,0 +1,67 @@
+name: Verify eight-layer simplification
+on:
+  workflow_dispatch:
+  push:
+    branches: [simplify-8-layers]
+
+permissions:
+  contents: read
+
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    container:
+      image: zmkfirmware/zmk-build-arm:stable
+    strategy:
+      fail-fast: false
+      matrix:
+        half: [left, right]
+    env:
+      LEGACY_REV: 9394f8c988bc8f1206fdef2e94a427b0d331f2c8
+      HALF: ${{ matrix.half }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Fetch original configuration
+        shell: bash
+        run: |
+          git clone https://github.com/gogamid/zmk-config.git "$RUNNER_TEMP/legacy"
+          git -C "$RUNNER_TEMP/legacy" checkout --detach "$LEGACY_REV"
+      - name: Initialize shared pinned ZMK workspace
+        shell: bash
+        run: |
+          west init -l config
+          west update --fetch-opt=--filter=tree:0
+          west zephyr-export
+          git -C zmk rev-parse HEAD
+          west list --format '{name} {revision} {path}' > "$RUNNER_TEMP/resolved-west.yml"
+          # Optional projects may be intentionally uncloned. Record actual HEADs of present projects.
+          west forall -c 'git rev-parse HEAD' >> "$RUNNER_TEMP/resolved-west.yml"
+      - name: Build original and native using the same workspace
+        shell: bash
+        run: |
+          west build -p always -s zmk/app -d "$RUNNER_TEMP/old-build" -b nice_nano//zmk -- -DSHIELD=corne_$HALF -DZMK_CONFIG="$RUNNER_TEMP/legacy/config"
+          west build -p always -s zmk/app -d "$RUNNER_TEMP/new-build" -b nice_nano//zmk -- -DSHIELD=corne_$HALF -DZMK_CONFIG="$GITHUB_WORKSPACE/config"
+      - name: Compare resolved firmware configurations
+        shell: bash
+        run: |
+          export PYTHONPATH="$GITHUB_WORKSPACE/zephyr/scripts/dts/python-devicetree/src:${PYTHONPATH:-}"
+          python3 scripts/verify_8_layers.py --half "$HALF" --old "$RUNNER_TEMP/old-build" --new "$RUNNER_TEMP/new-build" --out "$GITHUB_WORKSPACE/verification-output"
+      - name: Collect generated files
+        if: always()
+        shell: bash
+        run: |
+          mkdir -p verification-output
+          for variant in old new; do
+            dir="$RUNNER_TEMP/$variant-build/zephyr"
+            for pair in "zephyr.dts:devicetree.dts" ".config:kconfig.txt"; do
+              src="${pair%%:*}"; dest="${pair#*:}"
+              if test -f "$dir/$src"; then cp "$dir/$src" "verification-output/$variant-$dest"; fi
+            done
+          done
+          if test -f "$RUNNER_TEMP/resolved-west.yml"; then cp "$RUNNER_TEMP/resolved-west.yml" verification-output/; fi
+          if test -f "$RUNNER_TEMP/new-build/zephyr/zmk.uf2"; then cp "$RUNNER_TEMP/new-build/zephyr/zmk.uf2" "verification-output/chocofi_$HALF.uf2"; fi
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: eight-layer-comparison-${{ matrix.half }}
+          path: verification-output/
