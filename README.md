@@ -5,7 +5,7 @@ Based on [Miryoku ZMK](https://github.com/manna-harbour/miryoku_zmk) (Copyright 
 
 ## Configuration
 
-- `config/corne.keymap`: all ten layers, exactly 36 physical key bindings each. Colemak-DH, flipped hands, linear Vim-style navigation, QWERTY Extra, Tap, Button, Mouse, Media, Num, Sym and Fun.
+- `config/corne.keymap`: all eight layers, exactly 36 physical key bindings each. Colemak-DH, flipped hands, linear Vim-style navigation, Tap, Mouse, Media, Num, Sym and Fun.
 - `config/custom_behaviors.dtsi`: 175 ms tap-preferred home-row mods and layer-taps, persistent layer guards, Bluetooth clear shortcuts, Caps Word and output selection.
 - `config/mouse_speed.h`: maximum movement and scroll velocities.
 - `config/mouse.dtsi`: native ZMK cursor and scroll acceleration.
@@ -19,7 +19,7 @@ The five-column physical layout exposes exactly 36 positions. The electrical mat
 
 Left thumbs (outer to inner): Delete/Fun, Backspace/Num, Enter/Sym.
 Right thumbs (inner to outer): Tab/Mouse, Space/Nav, Escape/Media.
-Hold Z or slash for Button. Hold a thumb to enter its layer temporarily. Double tap the corresponding persistent layer key to lock it. Double tap Base (physical P in right-hand functional layers, L in left-hand functional layers) to return. Tap layer retains the original no-hold behavior; reset the keyboard to exit if locked there.
+Z and slash are ordinary keys. Hold a thumb to enter its layer temporarily. Double tap the corresponding persistent layer key to lock it. Double tap Base (physical P in right-hand functional layers, L in left-hand functional layers) to return. Tap layer retains the original no-hold behavior; reset the keyboard to exit if locked there.
 
 ## Build and flash
 
@@ -27,6 +27,6 @@ Use the Build ZMK firmware workflow in GitHub Actions on main. Download the firm
 
 ## Validation
 
-Test base typing, all eight home-row modifiers, thumb hold/tap, persistent layer return, macOS clipboard commands, mouse movement, all mouse buttons and scrolling, media controls, USB/BLE output and Bluetooth profiles. RGB and external power remain mapped as in the original; their effects depend on hardware support. This baseline does not add AeroSpace shortcuts or alter the key assignments for optimization.
+Test base typing, all eight home-row modifiers, thumb hold/tap, persistent layer return, mouse movement, all mouse buttons and scrolling, media controls, USB/BLE output and Bluetooth profiles. RGB and external power remain mapped as in the original; their effects depend on hardware support. Extra and Button layers are removed. Editing shortcuts and four unused function-layer keys are unassigned; no workspace shortcuts are added.
 
 See [ZMK keymaps](https://zmk.dev/docs/keymaps), [mouse emulation](https://zmk.dev/docs/keymaps/behaviors/mouse-emulation) and [configuration](https://zmk.dev/docs/config).
