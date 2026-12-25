@@ -3,6 +3,14 @@
 Native ZMK baseline for a 36-key Chocofi with nice!nano v2 on each half.
 Based on [Miryoku ZMK](https://github.com/manna-harbour/miryoku_zmk) (Copyright 2021–2023 Manna Harbour) and [the previous personal configuration](https://github.com/gogamid/miryoku_zmk/tree/686232375309283f9daf146d1f9a849655069bb0). No Miryoku wrapper or external behavior modules are required.
 
+## Keymap
+
+![Eight Chocofi layers, including the six thumb keys](docs/keymap.svg)
+
+[Try the interactive keyboard](https://gogamid.github.io/#keyboard) · [Download a tested firmware release](https://github.com/gogamid/zmk-config/releases)
+
+Run `python3 tools/keymap.py` (Python 3.10+) after changing bindings. It reads the flat binding lists in `config/corne.keymap` and writes the SVG and `docs/keymap.json` together. Use `python3 tools/keymap.py --site ../gogamid.github.io` to also refresh `assets/keymap.json` in a checkout of the homepage. Commit the generated files in each repository. The website reads the JSON directly; binding changes require no JavaScript rebuild. Add labels in `tools/keymap.py` when introducing new behaviors.
+
 ## Configuration
 
 - `config/corne.keymap`: all eight layers, exactly 36 physical key bindings each. Colemak-DH, flipped hands, linear Vim-style navigation, Tap, Mouse, Media, Num, Sym and Fun.

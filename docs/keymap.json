@@ -1,0 +1,1226 @@
+{
+  "Base": [
+    {
+      "binding": "&kp Q",
+      "label": "Q"
+    },
+    {
+      "binding": "&kp W",
+      "label": "W"
+    },
+    {
+      "binding": "&kp F",
+      "label": "F"
+    },
+    {
+      "binding": "&kp P",
+      "label": "P"
+    },
+    {
+      "binding": "&kp B",
+      "label": "B"
+    },
+    {
+      "binding": "&kp J",
+      "label": "J"
+    },
+    {
+      "binding": "&kp L",
+      "label": "L"
+    },
+    {
+      "binding": "&kp U",
+      "label": "U"
+    },
+    {
+      "binding": "&kp Y",
+      "label": "Y"
+    },
+    {
+      "binding": "&kp SQT",
+      "label": "'"
+    },
+    {
+      "binding": "&hm LGUI A",
+      "label": "A",
+      "hold": "GUI"
+    },
+    {
+      "binding": "&hm LALT R",
+      "label": "R",
+      "hold": "Alt"
+    },
+    {
+      "binding": "&hm LCTRL S",
+      "label": "S",
+      "hold": "Ctrl"
+    },
+    {
+      "binding": "&hm LSHFT T",
+      "label": "T",
+      "hold": "Shift"
+    },
+    {
+      "binding": "&kp G",
+      "label": "G"
+    },
+    {
+      "binding": "&kp M",
+      "label": "M"
+    },
+    {
+      "binding": "&hm LSHFT N",
+      "label": "N",
+      "hold": "Shift"
+    },
+    {
+      "binding": "&hm LCTRL E",
+      "label": "E",
+      "hold": "Ctrl"
+    },
+    {
+      "binding": "&hm LALT I",
+      "label": "I",
+      "hold": "Alt"
+    },
+    {
+      "binding": "&hm LGUI O",
+      "label": "O",
+      "hold": "GUI"
+    },
+    {
+      "binding": "&kp Z",
+      "label": "Z"
+    },
+    {
+      "binding": "&kp X",
+      "label": "X"
+    },
+    {
+      "binding": "&kp C",
+      "label": "C"
+    },
+    {
+      "binding": "&kp D",
+      "label": "D"
+    },
+    {
+      "binding": "&kp V",
+      "label": "V"
+    },
+    {
+      "binding": "&kp K",
+      "label": "K"
+    },
+    {
+      "binding": "&kp H",
+      "label": "H"
+    },
+    {
+      "binding": "&kp COMMA",
+      "label": ","
+    },
+    {
+      "binding": "&kp DOT",
+      "label": "."
+    },
+    {
+      "binding": "&kp SLASH",
+      "label": "/"
+    },
+    {
+      "binding": "&layer_tap FUN DEL",
+      "label": "Del",
+      "hold": "Fun",
+      "target": "Fun"
+    },
+    {
+      "binding": "&layer_tap NUM BSPC",
+      "label": "Bksp",
+      "hold": "Num",
+      "target": "Num"
+    },
+    {
+      "binding": "&layer_tap SYM RET",
+      "label": "Enter",
+      "hold": "Sym",
+      "target": "Sym"
+    },
+    {
+      "binding": "&layer_tap MOUSE TAB",
+      "label": "Tab",
+      "hold": "Mouse",
+      "target": "Mouse"
+    },
+    {
+      "binding": "&layer_tap NAV SPACE",
+      "label": "Space",
+      "hold": "Nav",
+      "target": "Nav"
+    },
+    {
+      "binding": "&layer_tap MEDIA ESC",
+      "label": "Esc",
+      "hold": "Media",
+      "target": "Media"
+    }
+  ],
+  "Tap": [
+    {
+      "binding": "&kp Q",
+      "label": "Q"
+    },
+    {
+      "binding": "&kp W",
+      "label": "W"
+    },
+    {
+      "binding": "&kp F",
+      "label": "F"
+    },
+    {
+      "binding": "&kp P",
+      "label": "P"
+    },
+    {
+      "binding": "&kp B",
+      "label": "B"
+    },
+    {
+      "binding": "&kp J",
+      "label": "J"
+    },
+    {
+      "binding": "&kp L",
+      "label": "L"
+    },
+    {
+      "binding": "&kp U",
+      "label": "U"
+    },
+    {
+      "binding": "&kp Y",
+      "label": "Y"
+    },
+    {
+      "binding": "&kp SQT",
+      "label": "'"
+    },
+    {
+      "binding": "&kp A",
+      "label": "A"
+    },
+    {
+      "binding": "&kp R",
+      "label": "R"
+    },
+    {
+      "binding": "&kp S",
+      "label": "S"
+    },
+    {
+      "binding": "&kp T",
+      "label": "T"
+    },
+    {
+      "binding": "&kp G",
+      "label": "G"
+    },
+    {
+      "binding": "&kp M",
+      "label": "M"
+    },
+    {
+      "binding": "&kp N",
+      "label": "N"
+    },
+    {
+      "binding": "&kp E",
+      "label": "E"
+    },
+    {
+      "binding": "&kp I",
+      "label": "I"
+    },
+    {
+      "binding": "&kp O",
+      "label": "O"
+    },
+    {
+      "binding": "&kp Z",
+      "label": "Z"
+    },
+    {
+      "binding": "&kp X",
+      "label": "X"
+    },
+    {
+      "binding": "&kp C",
+      "label": "C"
+    },
+    {
+      "binding": "&kp D",
+      "label": "D"
+    },
+    {
+      "binding": "&kp V",
+      "label": "V"
+    },
+    {
+      "binding": "&kp K",
+      "label": "K"
+    },
+    {
+      "binding": "&kp H",
+      "label": "H"
+    },
+    {
+      "binding": "&kp COMMA",
+      "label": ","
+    },
+    {
+      "binding": "&kp DOT",
+      "label": "."
+    },
+    {
+      "binding": "&kp SLASH",
+      "label": "/"
+    },
+    {
+      "binding": "&kp DEL",
+      "label": "Del"
+    },
+    {
+      "binding": "&kp BSPC",
+      "label": "Bksp"
+    },
+    {
+      "binding": "&kp RET",
+      "label": "Enter"
+    },
+    {
+      "binding": "&kp TAB",
+      "label": "Tab"
+    },
+    {
+      "binding": "&kp SPACE",
+      "label": "Space"
+    },
+    {
+      "binding": "&kp ESC",
+      "label": "Esc"
+    }
+  ],
+  "Nav": [
+    {
+      "binding": "&kp HOME",
+      "label": "Home"
+    },
+    {
+      "binding": "&kp PG_DN",
+      "label": "PgDn"
+    },
+    {
+      "binding": "&kp PG_UP",
+      "label": "PgUp"
+    },
+    {
+      "binding": "&kp END",
+      "label": "End"
+    },
+    {
+      "binding": "&kp INS",
+      "label": "Ins"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&lock_base",
+      "label": "Base",
+      "target": "Base",
+      "gesture": "double"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&lock_tap",
+      "label": "Tap",
+      "target": "Tap",
+      "gesture": "double"
+    },
+    {
+      "binding": "&bootloader",
+      "label": "Boot"
+    },
+    {
+      "binding": "&kp LEFT",
+      "label": "←"
+    },
+    {
+      "binding": "&kp DOWN",
+      "label": "↓"
+    },
+    {
+      "binding": "&kp UP",
+      "label": "↑"
+    },
+    {
+      "binding": "&kp RIGHT",
+      "label": "→"
+    },
+    {
+      "binding": "&caps_or_word",
+      "label": "CapsW"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&kp LSHFT",
+      "label": "Shift"
+    },
+    {
+      "binding": "&kp LCTRL",
+      "label": "Ctrl"
+    },
+    {
+      "binding": "&kp LALT",
+      "label": "Alt"
+    },
+    {
+      "binding": "&kp LGUI",
+      "label": "GUI"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&tog NAV",
+      "label": "Nav",
+      "target": "Nav",
+      "gesture": "toggle"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&kp DEL",
+      "label": "Del"
+    },
+    {
+      "binding": "&kp BSPC",
+      "label": "Bksp"
+    },
+    {
+      "binding": "&kp RET",
+      "label": "Enter"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    }
+  ],
+  "Mouse": [
+    {
+      "binding": "&msc SCRL_LEFT",
+      "label": "Wh←"
+    },
+    {
+      "binding": "&msc SCRL_DOWN",
+      "label": "Wh↓"
+    },
+    {
+      "binding": "&msc SCRL_UP",
+      "label": "Wh↑"
+    },
+    {
+      "binding": "&msc SCRL_RIGHT",
+      "label": "Wh→"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&lock_base",
+      "label": "Base",
+      "target": "Base",
+      "gesture": "double"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&lock_tap",
+      "label": "Tap",
+      "target": "Tap",
+      "gesture": "double"
+    },
+    {
+      "binding": "&bootloader",
+      "label": "Boot"
+    },
+    {
+      "binding": "&mmv MOVE_LEFT",
+      "label": "←"
+    },
+    {
+      "binding": "&mmv MOVE_DOWN",
+      "label": "↓"
+    },
+    {
+      "binding": "&mmv MOVE_UP",
+      "label": "↑"
+    },
+    {
+      "binding": "&mmv MOVE_RIGHT",
+      "label": "→"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&kp LSHFT",
+      "label": "Shift"
+    },
+    {
+      "binding": "&kp LCTRL",
+      "label": "Ctrl"
+    },
+    {
+      "binding": "&kp LALT",
+      "label": "Alt"
+    },
+    {
+      "binding": "&kp LGUI",
+      "label": "GUI"
+    },
+    {
+      "binding": "&kp HOME",
+      "label": "Home"
+    },
+    {
+      "binding": "&kp PG_DN",
+      "label": "PgDn"
+    },
+    {
+      "binding": "&kp PG_UP",
+      "label": "PgUp"
+    },
+    {
+      "binding": "&kp END",
+      "label": "End"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&tog MOUSE",
+      "label": "Mouse",
+      "target": "Mouse",
+      "gesture": "toggle"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&mkp MB3",
+      "label": "Btn3"
+    },
+    {
+      "binding": "&mkp MB1",
+      "label": "Btn1"
+    },
+    {
+      "binding": "&mkp MB2",
+      "label": "Btn2"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    }
+  ],
+  "Media": [
+    {
+      "binding": "&rgb_ug RGB_EFF",
+      "label": "FX"
+    },
+    {
+      "binding": "&rgb_ug RGB_HUI",
+      "label": "Hue+"
+    },
+    {
+      "binding": "&rgb_ug RGB_SAI",
+      "label": "Sat+"
+    },
+    {
+      "binding": "&rgb_ug RGB_BRI",
+      "label": "Bri+"
+    },
+    {
+      "binding": "&rgb_ug RGB_TOG",
+      "label": "RGB"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&lock_base",
+      "label": "Base",
+      "target": "Base",
+      "gesture": "double"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&lock_tap",
+      "label": "Tap",
+      "target": "Tap",
+      "gesture": "double"
+    },
+    {
+      "binding": "&bootloader",
+      "label": "Boot"
+    },
+    {
+      "binding": "&kp C_PREV",
+      "label": "Prev"
+    },
+    {
+      "binding": "&kp C_VOL_DN",
+      "label": "Vol−"
+    },
+    {
+      "binding": "&kp C_VOL_UP",
+      "label": "Vol+"
+    },
+    {
+      "binding": "&kp C_NEXT",
+      "label": "Next"
+    },
+    {
+      "binding": "&ext_power EP_TOG",
+      "label": "Power"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&kp LSHFT",
+      "label": "Shift"
+    },
+    {
+      "binding": "&kp LCTRL",
+      "label": "Ctrl"
+    },
+    {
+      "binding": "&kp LALT",
+      "label": "Alt"
+    },
+    {
+      "binding": "&kp LGUI",
+      "label": "GUI"
+    },
+    {
+      "binding": "&bt BT_SEL 0",
+      "label": "BT0"
+    },
+    {
+      "binding": "&bt BT_SEL 1",
+      "label": "BT1"
+    },
+    {
+      "binding": "&bt BT_SEL 2",
+      "label": "BT2"
+    },
+    {
+      "binding": "&bt BT_SEL 3",
+      "label": "BT3"
+    },
+    {
+      "binding": "&out OUT_TOG",
+      "label": "Out"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&tog MEDIA",
+      "label": "Media",
+      "target": "Media",
+      "gesture": "toggle"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&bt BT_CLR",
+      "label": "Clear"
+    },
+    {
+      "binding": "&kp C_MUTE",
+      "label": "Mute"
+    },
+    {
+      "binding": "&kp C_PP",
+      "label": "Play"
+    },
+    {
+      "binding": "&kp C_STOP",
+      "label": "Stop"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    }
+  ],
+  "Num": [
+    {
+      "binding": "&bootloader",
+      "label": "Boot"
+    },
+    {
+      "binding": "&lock_tap",
+      "label": "Tap",
+      "target": "Tap",
+      "gesture": "double"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&lock_base",
+      "label": "Base",
+      "target": "Base",
+      "gesture": "double"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&kp LBKT",
+      "label": "["
+    },
+    {
+      "binding": "&kp N7",
+      "label": "7"
+    },
+    {
+      "binding": "&kp N8",
+      "label": "8"
+    },
+    {
+      "binding": "&kp N9",
+      "label": "9"
+    },
+    {
+      "binding": "&kp RBKT",
+      "label": "]"
+    },
+    {
+      "binding": "&kp LGUI",
+      "label": "GUI"
+    },
+    {
+      "binding": "&kp LALT",
+      "label": "Alt"
+    },
+    {
+      "binding": "&kp LCTRL",
+      "label": "Ctrl"
+    },
+    {
+      "binding": "&kp LSHFT",
+      "label": "Shift"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&kp EQUAL",
+      "label": "="
+    },
+    {
+      "binding": "&kp N4",
+      "label": "4"
+    },
+    {
+      "binding": "&kp N5",
+      "label": "5"
+    },
+    {
+      "binding": "&kp N6",
+      "label": "6"
+    },
+    {
+      "binding": "&kp SEMI",
+      "label": ";"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&tog NUM",
+      "label": "Num",
+      "target": "Num",
+      "gesture": "toggle"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&kp BSLH",
+      "label": "\\"
+    },
+    {
+      "binding": "&kp N1",
+      "label": "1"
+    },
+    {
+      "binding": "&kp N2",
+      "label": "2"
+    },
+    {
+      "binding": "&kp N3",
+      "label": "3"
+    },
+    {
+      "binding": "&kp GRAVE",
+      "label": "`"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&kp MINUS",
+      "label": "−"
+    },
+    {
+      "binding": "&kp N0",
+      "label": "0"
+    },
+    {
+      "binding": "&kp DOT",
+      "label": "."
+    }
+  ],
+  "Sym": [
+    {
+      "binding": "&bootloader",
+      "label": "Boot"
+    },
+    {
+      "binding": "&lock_tap",
+      "label": "Tap",
+      "target": "Tap",
+      "gesture": "double"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&lock_base",
+      "label": "Base",
+      "target": "Base",
+      "gesture": "double"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&kp LBRC",
+      "label": "{"
+    },
+    {
+      "binding": "&kp AMPS",
+      "label": "&"
+    },
+    {
+      "binding": "&kp ASTRK",
+      "label": "*"
+    },
+    {
+      "binding": "&kp LPAR",
+      "label": "("
+    },
+    {
+      "binding": "&kp RBRC",
+      "label": "}"
+    },
+    {
+      "binding": "&kp LGUI",
+      "label": "GUI"
+    },
+    {
+      "binding": "&kp LALT",
+      "label": "Alt"
+    },
+    {
+      "binding": "&kp LCTRL",
+      "label": "Ctrl"
+    },
+    {
+      "binding": "&kp LSHFT",
+      "label": "Shift"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&kp PLUS",
+      "label": "+"
+    },
+    {
+      "binding": "&kp DLLR",
+      "label": "$"
+    },
+    {
+      "binding": "&kp PRCNT",
+      "label": "%"
+    },
+    {
+      "binding": "&kp CARET",
+      "label": "^"
+    },
+    {
+      "binding": "&kp COLON",
+      "label": ":"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&tog SYM",
+      "label": "Sym",
+      "target": "Sym",
+      "gesture": "toggle"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&kp PIPE",
+      "label": "|"
+    },
+    {
+      "binding": "&kp EXCL",
+      "label": "!"
+    },
+    {
+      "binding": "&kp AT",
+      "label": "@"
+    },
+    {
+      "binding": "&kp HASH",
+      "label": "#"
+    },
+    {
+      "binding": "&kp TILDE",
+      "label": "~"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&kp UNDER",
+      "label": "_"
+    },
+    {
+      "binding": "&kp LPAR",
+      "label": "("
+    },
+    {
+      "binding": "&kp RPAR",
+      "label": ")"
+    }
+  ],
+  "Fun": [
+    {
+      "binding": "&bootloader",
+      "label": "Boot"
+    },
+    {
+      "binding": "&lock_tap",
+      "label": "Tap",
+      "target": "Tap",
+      "gesture": "double"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&lock_base",
+      "label": "Base",
+      "target": "Base",
+      "gesture": "double"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&kp F7",
+      "label": "F7"
+    },
+    {
+      "binding": "&kp F8",
+      "label": "F8"
+    },
+    {
+      "binding": "&kp F9",
+      "label": "F9"
+    },
+    {
+      "binding": "&kp F12",
+      "label": "F12"
+    },
+    {
+      "binding": "&kp LGUI",
+      "label": "GUI"
+    },
+    {
+      "binding": "&kp LALT",
+      "label": "Alt"
+    },
+    {
+      "binding": "&kp LCTRL",
+      "label": "Ctrl"
+    },
+    {
+      "binding": "&kp LSHFT",
+      "label": "Shift"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&kp F4",
+      "label": "F4"
+    },
+    {
+      "binding": "&kp F5",
+      "label": "F5"
+    },
+    {
+      "binding": "&kp F6",
+      "label": "F6"
+    },
+    {
+      "binding": "&kp F11",
+      "label": "F11"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&tog FUN",
+      "label": "Fun",
+      "target": "Fun",
+      "gesture": "toggle"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&kp F1",
+      "label": "F1"
+    },
+    {
+      "binding": "&kp F2",
+      "label": "F2"
+    },
+    {
+      "binding": "&kp F3",
+      "label": "F3"
+    },
+    {
+      "binding": "&kp F10",
+      "label": "F10"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    },
+    {
+      "binding": "&kp TAB",
+      "label": "Tab"
+    },
+    {
+      "binding": "&kp SPACE",
+      "label": "Space"
+    },
+    {
+      "binding": "&none",
+      "label": ""
+    }
+  ]
+}
