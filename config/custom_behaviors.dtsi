@@ -21,7 +21,7 @@
             bindings = <&mo>, <&kp>;
         };
 
-        // Single tap does nothing; double tap selects a persistent layer.
+        // Double-tap guards for Base and Tap; functional layers use native locking toggles.
         lock_base: lock_base {
             compatible = "zmk,behavior-tap-dance";
             #binding-cells = <0>;
@@ -34,48 +34,6 @@
             #binding-cells = <0>;
             tapping-term-ms = <175>;
             bindings = <&none>, <&to TAP>;
-        };
-
-        lock_nav: lock_nav {
-            compatible = "zmk,behavior-tap-dance";
-            #binding-cells = <0>;
-            tapping-term-ms = <175>;
-            bindings = <&none>, <&to NAV>;
-        };
-
-        lock_mouse: lock_mouse {
-            compatible = "zmk,behavior-tap-dance";
-            #binding-cells = <0>;
-            tapping-term-ms = <175>;
-            bindings = <&none>, <&to MOUSE>;
-        };
-
-        lock_media: lock_media {
-            compatible = "zmk,behavior-tap-dance";
-            #binding-cells = <0>;
-            tapping-term-ms = <175>;
-            bindings = <&none>, <&to MEDIA>;
-        };
-
-        lock_num: lock_num {
-            compatible = "zmk,behavior-tap-dance";
-            #binding-cells = <0>;
-            tapping-term-ms = <175>;
-            bindings = <&none>, <&to NUM>;
-        };
-
-        lock_sym: lock_sym {
-            compatible = "zmk,behavior-tap-dance";
-            #binding-cells = <0>;
-            tapping-term-ms = <175>;
-            bindings = <&none>, <&to SYM>;
-        };
-
-        lock_fun: lock_fun {
-            compatible = "zmk,behavior-tap-dance";
-            #binding-cells = <0>;
-            tapping-term-ms = <175>;
-            bindings = <&none>, <&to FUN>;
         };
 
         caps_or_word: caps_or_word {
