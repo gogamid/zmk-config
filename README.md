@@ -9,7 +9,7 @@ Based on [Miryoku ZMK](https://github.com/manna-harbour/miryoku_zmk) (Copyright 
 - `config/custom_behaviors.dtsi`: 175 ms tap-preferred home-row mods and layer-taps, Base/Tap guards, Bluetooth clear protection and Caps Word.
 - `config/mouse_speed.h`: maximum cursor speed.
 - `config/mouse.dtsi`: ZMK cursor acceleration and native scroll defaults.
-- `config/corne.conf`: sleep, keyboard name and pointing.
+- `config/corne.conf`: sleep, keyboard name, pointing and Bluetooth battery reporting for both halves. Some hosts display only the central half's battery level.
 - `config/west.yml`: upstream ZMK commit pin.
 - `build.yaml`: Corne left and right firmware.
 
