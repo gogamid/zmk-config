@@ -2,7 +2,7 @@ name: Build ZMK firmware
 on:
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [main, experiment-default-zmk-mouse]
     paths:
       - 'config/**'
       - build.yaml
