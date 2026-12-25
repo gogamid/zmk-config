@@ -2,7 +2,7 @@ name: Build ZMK firmware
 on:
   workflow_dispatch:
   push:
-    branches: [main, test-zmk-v0.3.0]
+    branches: [test-zmk-v0.3.0]
     paths:
       - 'config/**'
       - build.yaml
