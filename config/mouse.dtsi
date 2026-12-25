@@ -2,12 +2,13 @@
 // https://github.com/manna-harbour/miryoku
 // Based on gogamid/miryoku_zmk at 686232375309283f9daf146d1f9a849655069bb0.
 
-// Cursor acceleration, matching the original configuration.
+// Cursor acceleration: linear ramp over 500 ms with 125 Hz updates.
 &mmv {
     acceleration-exponent = <1>;
-    time-to-max-speed-ms = <600>;
+    time-to-max-speed-ms = <500>;
     delay-ms = <0>;
+    trigger-period-ms = <8>;
 };
 
-// Miryoku leaves scroll timing and acceleration at upstream defaults.
-// Do not override &msc; mouse_speed.h still sets its scroll velocity.
+// Scroll acceleration stays at native ZMK defaults (uniform speed).
+// Do not override &msc; mouse_speed.h sets its scroll velocity.
