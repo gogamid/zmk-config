@@ -1,1214 +1,1238 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 1048" font-family="system-ui,sans-serif" fill="#eef2ff">
-<title>Chocofi · 36 keys</title>
-<rect width="100%" height="100%" fill="#101620"/>
-<text x="30" y="35" font-size="21" font-weight="bold">Chocofi</text>
-<text x="1250" y="35" text-anchor="end" font-size="15">Lower label: hold  ·  2×: double-tap  ·  Toggle: tap once  ·  Wh: scroll</text>
-<g transform="translate(320 194)">
-<text x="-290" y="-116" font-size="19" font-weight="600" fill="#91efd0">Base</text>
-<g transform="translate(-268.1 -41.4)" text-anchor="middle"><title>&amp;kp Q</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Q</text>
-</g>
-<g transform="translate(-225.8 -69.6)" text-anchor="middle"><title>&amp;kp W</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="5" font-size="14">W</text>
-</g>
-<g transform="translate(-183.5 -83.7)" text-anchor="middle"><title>&amp;kp F</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="5" font-size="14">F</text>
-</g>
-<g transform="translate(-141.2 -68.1)" text-anchor="middle"><title>&amp;kp P</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="5" font-size="14">P</text>
-</g>
-<g transform="translate(-98.9 -62.5)" text-anchor="middle"><title>&amp;kp B</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="5" font-size="14">B</text>
-</g>
-<g transform="translate(98.9 -62.5)" text-anchor="middle"><title>&amp;kp J</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="5" font-size="14">J</text>
-</g>
-<g transform="translate(141.2 -68.1)" text-anchor="middle"><title>&amp;kp L</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="5" font-size="14">L</text>
-</g>
-<g transform="translate(183.5 -83.7)" text-anchor="middle"><title>&amp;kp U</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="5" font-size="14">U</text>
-</g>
-<g transform="translate(225.8 -69.6)" text-anchor="middle"><title>&amp;kp Y</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Y</text>
-</g>
-<g transform="translate(268.1 -41.4)" text-anchor="middle"><title>&amp;kp SQT</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="5" font-size="14">&#x27;</text>
-</g>
-<g transform="translate(-268.1 -1.4)" text-anchor="middle"><title>&amp;hm LGUI A</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="0" font-size="14">A</text>
-<text y="12" font-size="10" fill="#91efd0">GUI</text>
-</g>
-<g transform="translate(-225.8 -29.6)" text-anchor="middle"><title>&amp;hm LALT R</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="0" font-size="14">R</text>
-<text y="12" font-size="10" fill="#91efd0">Alt</text>
-</g>
-<g transform="translate(-183.5 -43.7)" text-anchor="middle"><title>&amp;hm LCTRL S</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="0" font-size="14">S</text>
-<text y="12" font-size="10" fill="#91efd0">Ctrl</text>
-</g>
-<g transform="translate(-141.2 -28.2)" text-anchor="middle"><title>&amp;hm LSHFT T</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="0" font-size="14">T</text>
-<text y="12" font-size="10" fill="#91efd0">Shift</text>
-</g>
-<g transform="translate(-98.9 -22.6)" text-anchor="middle"><title>&amp;kp G</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="5" font-size="14">G</text>
-</g>
-<g transform="translate(98.9 -22.6)" text-anchor="middle"><title>&amp;kp M</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="5" font-size="14">M</text>
-</g>
-<g transform="translate(141.2 -28.2)" text-anchor="middle"><title>&amp;hm LSHFT N</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="0" font-size="14">N</text>
-<text y="12" font-size="10" fill="#91efd0">Shift</text>
-</g>
-<g transform="translate(183.5 -43.7)" text-anchor="middle"><title>&amp;hm LCTRL E</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="0" font-size="14">E</text>
-<text y="12" font-size="10" fill="#91efd0">Ctrl</text>
-</g>
-<g transform="translate(225.8 -29.6)" text-anchor="middle"><title>&amp;hm LALT I</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="0" font-size="14">I</text>
-<text y="12" font-size="10" fill="#91efd0">Alt</text>
-</g>
-<g transform="translate(268.1 -1.4)" text-anchor="middle"><title>&amp;hm LGUI O</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="0" font-size="14">O</text>
-<text y="12" font-size="10" fill="#91efd0">GUI</text>
-</g>
-<g transform="translate(-268.1 38.5)" text-anchor="middle"><title>&amp;kp Z</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Z</text>
-</g>
-<g transform="translate(-225.8 10.3)" text-anchor="middle"><title>&amp;kp X</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="5" font-size="14">X</text>
-</g>
-<g transform="translate(-183.5 -3.8)" text-anchor="middle"><title>&amp;kp C</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="5" font-size="14">C</text>
-</g>
-<g transform="translate(-141.2 11.8)" text-anchor="middle"><title>&amp;kp D</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="5" font-size="14">D</text>
-</g>
-<g transform="translate(-98.9 17.4)" text-anchor="middle"><title>&amp;kp V</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="5" font-size="14">V</text>
-</g>
-<g transform="translate(98.9 17.4)" text-anchor="middle"><title>&amp;kp K</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="5" font-size="14">K</text>
-</g>
-<g transform="translate(141.2 11.8)" text-anchor="middle"><title>&amp;kp H</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="5" font-size="14">H</text>
-</g>
-<g transform="translate(183.5 -3.8)" text-anchor="middle"><title>&amp;kp COMMA</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="5" font-size="14">,</text>
-</g>
-<g transform="translate(225.8 10.3)" text-anchor="middle"><title>&amp;kp DOT</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="5" font-size="14">.</text>
-</g>
-<g transform="translate(268.1 38.5)" text-anchor="middle"><title>&amp;kp SLASH</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="5" font-size="14">/</text>
-</g>
-<g transform="translate(-155.1 58.7)" text-anchor="middle"><title>&amp;layer_tap FUN DEL</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="0" font-size="14">Del</text>
-<text y="12" font-size="10" fill="#91efd0">Fun</text>
-</g>
-<g transform="translate(-108.0 64.8)" text-anchor="middle"><title>&amp;layer_tap NUM BSPC</title>
-<rect transform="rotate(15)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="0" font-size="14">Bksp</text>
-<text y="12" font-size="10" fill="#91efd0">Num</text>
-</g>
-<g transform="translate(-59.5 72.4)" text-anchor="middle"><title>&amp;layer_tap SYM RET</title>
-<rect transform="rotate(30)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="0" font-size="11">Enter</text>
-<text y="12" font-size="10" fill="#91efd0">Sym</text>
-</g>
-<g transform="translate(59.5 72.4)" text-anchor="middle"><title>&amp;layer_tap MOUSE TAB</title>
-<rect transform="rotate(-30)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="0" font-size="14">Tab</text>
-<text y="12" font-size="10" fill="#91efd0">Mouse</text>
-</g>
-<g transform="translate(108.0 64.8)" text-anchor="middle"><title>&amp;layer_tap NAV SPACE</title>
-<rect transform="rotate(-15)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="0" font-size="11">Space</text>
-<text y="12" font-size="10" fill="#91efd0">Nav</text>
-</g>
-<g transform="translate(155.1 58.7)" text-anchor="middle"><title>&amp;layer_tap MEDIA ESC</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#91efd0" stroke-opacity="0.55"/>
-<text y="0" font-size="14">Esc</text>
-<text y="12" font-size="10" fill="#91efd0">Media</text>
-</g>
-</g>
-<g transform="translate(960 194)">
-<text x="-290" y="-116" font-size="19" font-weight="600" fill="#d0a6ff">Tap</text>
-<g transform="translate(-268.1 -41.4)" text-anchor="middle"><title>&amp;kp Q</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Q</text>
-</g>
-<g transform="translate(-225.8 -69.6)" text-anchor="middle"><title>&amp;kp W</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">W</text>
-</g>
-<g transform="translate(-183.5 -83.7)" text-anchor="middle"><title>&amp;kp F</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">F</text>
-</g>
-<g transform="translate(-141.2 -68.1)" text-anchor="middle"><title>&amp;kp P</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">P</text>
-</g>
-<g transform="translate(-98.9 -62.5)" text-anchor="middle"><title>&amp;kp B</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">B</text>
-</g>
-<g transform="translate(98.9 -62.5)" text-anchor="middle"><title>&amp;kp J</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">J</text>
-</g>
-<g transform="translate(141.2 -68.1)" text-anchor="middle"><title>&amp;kp L</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">L</text>
-</g>
-<g transform="translate(183.5 -83.7)" text-anchor="middle"><title>&amp;kp U</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">U</text>
-</g>
-<g transform="translate(225.8 -69.6)" text-anchor="middle"><title>&amp;kp Y</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Y</text>
-</g>
-<g transform="translate(268.1 -41.4)" text-anchor="middle"><title>&amp;kp SQT</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">&#x27;</text>
-</g>
-<g transform="translate(-268.1 -1.4)" text-anchor="middle"><title>&amp;kp A</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">A</text>
-</g>
-<g transform="translate(-225.8 -29.6)" text-anchor="middle"><title>&amp;kp R</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">R</text>
-</g>
-<g transform="translate(-183.5 -43.7)" text-anchor="middle"><title>&amp;kp S</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">S</text>
-</g>
-<g transform="translate(-141.2 -28.2)" text-anchor="middle"><title>&amp;kp T</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">T</text>
-</g>
-<g transform="translate(-98.9 -22.6)" text-anchor="middle"><title>&amp;kp G</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">G</text>
-</g>
-<g transform="translate(98.9 -22.6)" text-anchor="middle"><title>&amp;kp M</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">M</text>
-</g>
-<g transform="translate(141.2 -28.2)" text-anchor="middle"><title>&amp;kp N</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">N</text>
-</g>
-<g transform="translate(183.5 -43.7)" text-anchor="middle"><title>&amp;kp E</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">E</text>
-</g>
-<g transform="translate(225.8 -29.6)" text-anchor="middle"><title>&amp;kp I</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">I</text>
-</g>
-<g transform="translate(268.1 -1.4)" text-anchor="middle"><title>&amp;kp O</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">O</text>
-</g>
-<g transform="translate(-268.1 38.5)" text-anchor="middle"><title>&amp;kp Z</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Z</text>
-</g>
-<g transform="translate(-225.8 10.3)" text-anchor="middle"><title>&amp;kp X</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">X</text>
-</g>
-<g transform="translate(-183.5 -3.8)" text-anchor="middle"><title>&amp;kp C</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">C</text>
-</g>
-<g transform="translate(-141.2 11.8)" text-anchor="middle"><title>&amp;kp D</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">D</text>
-</g>
-<g transform="translate(-98.9 17.4)" text-anchor="middle"><title>&amp;kp V</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">V</text>
-</g>
-<g transform="translate(98.9 17.4)" text-anchor="middle"><title>&amp;kp K</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">K</text>
-</g>
-<g transform="translate(141.2 11.8)" text-anchor="middle"><title>&amp;kp H</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">H</text>
-</g>
-<g transform="translate(183.5 -3.8)" text-anchor="middle"><title>&amp;kp COMMA</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">,</text>
-</g>
-<g transform="translate(225.8 10.3)" text-anchor="middle"><title>&amp;kp DOT</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">.</text>
-</g>
-<g transform="translate(268.1 38.5)" text-anchor="middle"><title>&amp;kp SLASH</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">/</text>
-</g>
-<g transform="translate(-155.1 58.7)" text-anchor="middle"><title>&amp;kp DEL</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Del</text>
-</g>
-<g transform="translate(-108.0 64.8)" text-anchor="middle"><title>&amp;kp BSPC</title>
-<rect transform="rotate(15)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Bksp</text>
-</g>
-<g transform="translate(-59.5 72.4)" text-anchor="middle"><title>&amp;kp RET</title>
-<rect transform="rotate(30)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="11">Enter</text>
-</g>
-<g transform="translate(59.5 72.4)" text-anchor="middle"><title>&amp;kp TAB</title>
-<rect transform="rotate(-30)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Tab</text>
-</g>
-<g transform="translate(108.0 64.8)" text-anchor="middle"><title>&amp;kp SPACE</title>
-<rect transform="rotate(-15)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="11">Space</text>
-</g>
-<g transform="translate(155.1 58.7)" text-anchor="middle"><title>&amp;kp ESC</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#d0a6ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Esc</text>
-</g>
-</g>
-<g transform="translate(320 439)">
-<text x="-290" y="-116" font-size="19" font-weight="600" fill="#63dfeb">Nav</text>
-<g transform="translate(-268.1 -41.4)" text-anchor="middle"><title>&amp;kp HOME</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Home</text>
-</g>
-<g transform="translate(-225.8 -69.6)" text-anchor="middle"><title>&amp;kp PG_DN</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.55"/>
-<text y="5" font-size="14">PgDn</text>
-</g>
-<g transform="translate(-183.5 -83.7)" text-anchor="middle"><title>&amp;kp PG_UP</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.55"/>
-<text y="5" font-size="14">PgUp</text>
-</g>
-<g transform="translate(-141.2 -68.1)" text-anchor="middle"><title>&amp;kp END</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.55"/>
-<text y="5" font-size="14">End</text>
-</g>
-<g transform="translate(-98.9 -62.5)" text-anchor="middle"><title>&amp;kp INS</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Ins</text>
-</g>
-<g transform="translate(98.9 -62.5)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(141.2 -68.1)" text-anchor="middle"><title>&amp;lock_base</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.55"/>
-<text y="0" font-size="14">Base</text>
-<text y="12" font-size="10" fill="#63dfeb">2×</text>
-</g>
-<g transform="translate(183.5 -83.7)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(225.8 -69.6)" text-anchor="middle"><title>&amp;lock_tap</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.55"/>
-<text y="0" font-size="14">Tap</text>
-<text y="12" font-size="10" fill="#63dfeb">2×</text>
-</g>
-<g transform="translate(268.1 -41.4)" text-anchor="middle"><title>&amp;bootloader</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Boot</text>
-</g>
-<g transform="translate(-268.1 -1.4)" text-anchor="middle"><title>&amp;kp LEFT</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.55"/>
-<text y="5" font-size="14">←</text>
-</g>
-<g transform="translate(-225.8 -29.6)" text-anchor="middle"><title>&amp;kp DOWN</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.55"/>
-<text y="5" font-size="14">↓</text>
-</g>
-<g transform="translate(-183.5 -43.7)" text-anchor="middle"><title>&amp;kp UP</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.55"/>
-<text y="5" font-size="14">↑</text>
-</g>
-<g transform="translate(-141.2 -28.2)" text-anchor="middle"><title>&amp;kp RIGHT</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.55"/>
-<text y="5" font-size="14">→</text>
-</g>
-<g transform="translate(-98.9 -22.6)" text-anchor="middle"><title>&amp;caps_or_word</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.55"/>
-<text y="5" font-size="11">CapsW</text>
-</g>
-<g transform="translate(98.9 -22.6)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(141.2 -28.2)" text-anchor="middle"><title>&amp;kp LSHFT</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.55"/>
-<text y="5" font-size="11">Shift</text>
-</g>
-<g transform="translate(183.5 -43.7)" text-anchor="middle"><title>&amp;kp LCTRL</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Ctrl</text>
-</g>
-<g transform="translate(225.8 -29.6)" text-anchor="middle"><title>&amp;kp LALT</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Alt</text>
-</g>
-<g transform="translate(268.1 -1.4)" text-anchor="middle"><title>&amp;kp LGUI</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.55"/>
-<text y="5" font-size="14">GUI</text>
-</g>
-<g transform="translate(-268.1 38.5)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(-225.8 10.3)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(-183.5 -3.8)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(-141.2 11.8)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(-98.9 17.4)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(98.9 17.4)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(141.2 11.8)" text-anchor="middle"><title>&amp;tog NAV</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.55"/>
-<text y="0" font-size="14">Nav</text>
-<text y="12" font-size="10" fill="#63dfeb">Toggle</text>
-</g>
-<g transform="translate(183.5 -3.8)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(225.8 10.3)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(268.1 38.5)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(-155.1 58.7)" text-anchor="middle"><title>&amp;kp DEL</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Del</text>
-</g>
-<g transform="translate(-108.0 64.8)" text-anchor="middle"><title>&amp;kp BSPC</title>
-<rect transform="rotate(15)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Bksp</text>
-</g>
-<g transform="translate(-59.5 72.4)" text-anchor="middle"><title>&amp;kp RET</title>
-<rect transform="rotate(30)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.55"/>
-<text y="5" font-size="11">Enter</text>
-</g>
-<g transform="translate(59.5 72.4)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(-30)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(108.0 64.8)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(-15)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(155.1 58.7)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#63dfeb" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-</g>
-<g transform="translate(960 439)">
-<text x="-290" y="-116" font-size="19" font-weight="600" fill="#87b8ff">Mouse</text>
-<g transform="translate(-268.1 -41.4)" text-anchor="middle"><title>&amp;msc SCRL_LEFT</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Wh←</text>
-</g>
-<g transform="translate(-225.8 -69.6)" text-anchor="middle"><title>&amp;msc SCRL_DOWN</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Wh↓</text>
-</g>
-<g transform="translate(-183.5 -83.7)" text-anchor="middle"><title>&amp;msc SCRL_UP</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Wh↑</text>
-</g>
-<g transform="translate(-141.2 -68.1)" text-anchor="middle"><title>&amp;msc SCRL_RIGHT</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Wh→</text>
-</g>
-<g transform="translate(-98.9 -62.5)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(98.9 -62.5)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(141.2 -68.1)" text-anchor="middle"><title>&amp;lock_base</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.55"/>
-<text y="0" font-size="14">Base</text>
-<text y="12" font-size="10" fill="#87b8ff">2×</text>
-</g>
-<g transform="translate(183.5 -83.7)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(225.8 -69.6)" text-anchor="middle"><title>&amp;lock_tap</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.55"/>
-<text y="0" font-size="14">Tap</text>
-<text y="12" font-size="10" fill="#87b8ff">2×</text>
-</g>
-<g transform="translate(268.1 -41.4)" text-anchor="middle"><title>&amp;bootloader</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Boot</text>
-</g>
-<g transform="translate(-268.1 -1.4)" text-anchor="middle"><title>&amp;mmv MOVE_LEFT</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">←</text>
-</g>
-<g transform="translate(-225.8 -29.6)" text-anchor="middle"><title>&amp;mmv MOVE_DOWN</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">↓</text>
-</g>
-<g transform="translate(-183.5 -43.7)" text-anchor="middle"><title>&amp;mmv MOVE_UP</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">↑</text>
-</g>
-<g transform="translate(-141.2 -28.2)" text-anchor="middle"><title>&amp;mmv MOVE_RIGHT</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">→</text>
-</g>
-<g transform="translate(-98.9 -22.6)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(98.9 -22.6)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(141.2 -28.2)" text-anchor="middle"><title>&amp;kp LSHFT</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.55"/>
-<text y="5" font-size="11">Shift</text>
-</g>
-<g transform="translate(183.5 -43.7)" text-anchor="middle"><title>&amp;kp LCTRL</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Ctrl</text>
-</g>
-<g transform="translate(225.8 -29.6)" text-anchor="middle"><title>&amp;kp LALT</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Alt</text>
-</g>
-<g transform="translate(268.1 -1.4)" text-anchor="middle"><title>&amp;kp LGUI</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">GUI</text>
-</g>
-<g transform="translate(-268.1 38.5)" text-anchor="middle"><title>&amp;kp HOME</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Home</text>
-</g>
-<g transform="translate(-225.8 10.3)" text-anchor="middle"><title>&amp;kp PG_DN</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">PgDn</text>
-</g>
-<g transform="translate(-183.5 -3.8)" text-anchor="middle"><title>&amp;kp PG_UP</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">PgUp</text>
-</g>
-<g transform="translate(-141.2 11.8)" text-anchor="middle"><title>&amp;kp END</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">End</text>
-</g>
-<g transform="translate(-98.9 17.4)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(98.9 17.4)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(141.2 11.8)" text-anchor="middle"><title>&amp;tog MOUSE</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.55"/>
-<text y="0" font-size="11">Mouse</text>
-<text y="12" font-size="10" fill="#87b8ff">Toggle</text>
-</g>
-<g transform="translate(183.5 -3.8)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(225.8 10.3)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(268.1 38.5)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(-155.1 58.7)" text-anchor="middle"><title>&amp;mkp MB3</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Btn3</text>
-</g>
-<g transform="translate(-108.0 64.8)" text-anchor="middle"><title>&amp;mkp MB1</title>
-<rect transform="rotate(15)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Btn1</text>
-</g>
-<g transform="translate(-59.5 72.4)" text-anchor="middle"><title>&amp;mkp MB2</title>
-<rect transform="rotate(30)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Btn2</text>
-</g>
-<g transform="translate(59.5 72.4)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(-30)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(108.0 64.8)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(-15)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(155.1 58.7)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#87b8ff" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-</g>
-<g transform="translate(320 684)">
-<text x="-290" y="-116" font-size="19" font-weight="600" fill="#ff8fc2">Media</text>
-<g transform="translate(-268.1 -41.4)" text-anchor="middle"><title>&amp;rgb_ug RGB_EFF</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.55"/>
-<text y="5" font-size="14">FX</text>
-</g>
-<g transform="translate(-225.8 -69.6)" text-anchor="middle"><title>&amp;rgb_ug RGB_HUI</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Hue+</text>
-</g>
-<g transform="translate(-183.5 -83.7)" text-anchor="middle"><title>&amp;rgb_ug RGB_SAI</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Sat+</text>
-</g>
-<g transform="translate(-141.2 -68.1)" text-anchor="middle"><title>&amp;rgb_ug RGB_BRI</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Bri+</text>
-</g>
-<g transform="translate(-98.9 -62.5)" text-anchor="middle"><title>&amp;rgb_ug RGB_TOG</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.55"/>
-<text y="5" font-size="14">RGB</text>
-</g>
-<g transform="translate(98.9 -62.5)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(141.2 -68.1)" text-anchor="middle"><title>&amp;lock_base</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.55"/>
-<text y="0" font-size="14">Base</text>
-<text y="12" font-size="10" fill="#ff8fc2">2×</text>
-</g>
-<g transform="translate(183.5 -83.7)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(225.8 -69.6)" text-anchor="middle"><title>&amp;lock_tap</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.55"/>
-<text y="0" font-size="14">Tap</text>
-<text y="12" font-size="10" fill="#ff8fc2">2×</text>
-</g>
-<g transform="translate(268.1 -41.4)" text-anchor="middle"><title>&amp;bootloader</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Boot</text>
-</g>
-<g transform="translate(-268.1 -1.4)" text-anchor="middle"><title>&amp;kp C_PREV</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Prev</text>
-</g>
-<g transform="translate(-225.8 -29.6)" text-anchor="middle"><title>&amp;kp C_VOL_DN</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Vol−</text>
-</g>
-<g transform="translate(-183.5 -43.7)" text-anchor="middle"><title>&amp;kp C_VOL_UP</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Vol+</text>
-</g>
-<g transform="translate(-141.2 -28.2)" text-anchor="middle"><title>&amp;kp C_NEXT</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Next</text>
-</g>
-<g transform="translate(-98.9 -22.6)" text-anchor="middle"><title>&amp;ext_power EP_TOG</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.55"/>
-<text y="5" font-size="11">Power</text>
-</g>
-<g transform="translate(98.9 -22.6)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(141.2 -28.2)" text-anchor="middle"><title>&amp;kp LSHFT</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.55"/>
-<text y="5" font-size="11">Shift</text>
-</g>
-<g transform="translate(183.5 -43.7)" text-anchor="middle"><title>&amp;kp LCTRL</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Ctrl</text>
-</g>
-<g transform="translate(225.8 -29.6)" text-anchor="middle"><title>&amp;kp LALT</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Alt</text>
-</g>
-<g transform="translate(268.1 -1.4)" text-anchor="middle"><title>&amp;kp LGUI</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.55"/>
-<text y="5" font-size="14">GUI</text>
-</g>
-<g transform="translate(-268.1 38.5)" text-anchor="middle"><title>&amp;bt BT_SEL 0</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.55"/>
-<text y="5" font-size="14">BT0</text>
-</g>
-<g transform="translate(-225.8 10.3)" text-anchor="middle"><title>&amp;bt BT_SEL 1</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.55"/>
-<text y="5" font-size="14">BT1</text>
-</g>
-<g transform="translate(-183.5 -3.8)" text-anchor="middle"><title>&amp;bt BT_SEL 2</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.55"/>
-<text y="5" font-size="14">BT2</text>
-</g>
-<g transform="translate(-141.2 11.8)" text-anchor="middle"><title>&amp;bt BT_SEL 3</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.55"/>
-<text y="5" font-size="14">BT3</text>
-</g>
-<g transform="translate(-98.9 17.4)" text-anchor="middle"><title>&amp;out OUT_TOG</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Out</text>
-</g>
-<g transform="translate(98.9 17.4)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(141.2 11.8)" text-anchor="middle"><title>&amp;tog MEDIA</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.55"/>
-<text y="0" font-size="11">Media</text>
-<text y="12" font-size="10" fill="#ff8fc2">Toggle</text>
-</g>
-<g transform="translate(183.5 -3.8)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(225.8 10.3)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(268.1 38.5)" text-anchor="middle"><title>&amp;bt BT_CLR</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.55"/>
-<text y="5" font-size="11">Clear</text>
-</g>
-<g transform="translate(-155.1 58.7)" text-anchor="middle"><title>&amp;kp C_MUTE</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Mute</text>
-</g>
-<g transform="translate(-108.0 64.8)" text-anchor="middle"><title>&amp;kp C_PP</title>
-<rect transform="rotate(15)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Play</text>
-</g>
-<g transform="translate(-59.5 72.4)" text-anchor="middle"><title>&amp;kp C_STOP</title>
-<rect transform="rotate(30)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Stop</text>
-</g>
-<g transform="translate(59.5 72.4)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(-30)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(108.0 64.8)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(-15)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(155.1 58.7)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff8fc2" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-</g>
-<g transform="translate(960 684)">
-<text x="-290" y="-116" font-size="19" font-weight="600" fill="#ffbd70">Num</text>
-<g transform="translate(-268.1 -41.4)" text-anchor="middle"><title>&amp;bootloader</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Boot</text>
-</g>
-<g transform="translate(-225.8 -69.6)" text-anchor="middle"><title>&amp;lock_tap</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.55"/>
-<text y="0" font-size="14">Tap</text>
-<text y="12" font-size="10" fill="#ffbd70">2×</text>
-</g>
-<g transform="translate(-183.5 -83.7)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(-141.2 -68.1)" text-anchor="middle"><title>&amp;lock_base</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.55"/>
-<text y="0" font-size="14">Base</text>
-<text y="12" font-size="10" fill="#ffbd70">2×</text>
-</g>
-<g transform="translate(-98.9 -62.5)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(98.9 -62.5)" text-anchor="middle"><title>&amp;kp LBKT</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.55"/>
-<text y="5" font-size="14">[</text>
-</g>
-<g transform="translate(141.2 -68.1)" text-anchor="middle"><title>&amp;kp N7</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.55"/>
-<text y="5" font-size="14">7</text>
-</g>
-<g transform="translate(183.5 -83.7)" text-anchor="middle"><title>&amp;kp N8</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.55"/>
-<text y="5" font-size="14">8</text>
-</g>
-<g transform="translate(225.8 -69.6)" text-anchor="middle"><title>&amp;kp N9</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.55"/>
-<text y="5" font-size="14">9</text>
-</g>
-<g transform="translate(268.1 -41.4)" text-anchor="middle"><title>&amp;kp RBKT</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.55"/>
-<text y="5" font-size="14">]</text>
-</g>
-<g transform="translate(-268.1 -1.4)" text-anchor="middle"><title>&amp;kp LGUI</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.55"/>
-<text y="5" font-size="14">GUI</text>
-</g>
-<g transform="translate(-225.8 -29.6)" text-anchor="middle"><title>&amp;kp LALT</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Alt</text>
-</g>
-<g transform="translate(-183.5 -43.7)" text-anchor="middle"><title>&amp;kp LCTRL</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Ctrl</text>
-</g>
-<g transform="translate(-141.2 -28.2)" text-anchor="middle"><title>&amp;kp LSHFT</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.55"/>
-<text y="5" font-size="11">Shift</text>
-</g>
-<g transform="translate(-98.9 -22.6)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(98.9 -22.6)" text-anchor="middle"><title>&amp;kp EQUAL</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.55"/>
-<text y="5" font-size="14">=</text>
-</g>
-<g transform="translate(141.2 -28.2)" text-anchor="middle"><title>&amp;kp N4</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.55"/>
-<text y="5" font-size="14">4</text>
-</g>
-<g transform="translate(183.5 -43.7)" text-anchor="middle"><title>&amp;kp N5</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.55"/>
-<text y="5" font-size="14">5</text>
-</g>
-<g transform="translate(225.8 -29.6)" text-anchor="middle"><title>&amp;kp N6</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.55"/>
-<text y="5" font-size="14">6</text>
-</g>
-<g transform="translate(268.1 -1.4)" text-anchor="middle"><title>&amp;kp SEMI</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.55"/>
-<text y="5" font-size="14">;</text>
-</g>
-<g transform="translate(-268.1 38.5)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(-225.8 10.3)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(-183.5 -3.8)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(-141.2 11.8)" text-anchor="middle"><title>&amp;tog NUM</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.55"/>
-<text y="0" font-size="14">Num</text>
-<text y="12" font-size="10" fill="#ffbd70">Toggle</text>
-</g>
-<g transform="translate(-98.9 17.4)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(98.9 17.4)" text-anchor="middle"><title>&amp;kp BSLH</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.55"/>
-<text y="5" font-size="14">\</text>
-</g>
-<g transform="translate(141.2 11.8)" text-anchor="middle"><title>&amp;kp N1</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.55"/>
-<text y="5" font-size="14">1</text>
-</g>
-<g transform="translate(183.5 -3.8)" text-anchor="middle"><title>&amp;kp N2</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.55"/>
-<text y="5" font-size="14">2</text>
-</g>
-<g transform="translate(225.8 10.3)" text-anchor="middle"><title>&amp;kp N3</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.55"/>
-<text y="5" font-size="14">3</text>
-</g>
-<g transform="translate(268.1 38.5)" text-anchor="middle"><title>&amp;kp GRAVE</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.55"/>
-<text y="5" font-size="14">`</text>
-</g>
-<g transform="translate(-155.1 58.7)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(-108.0 64.8)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(15)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(-59.5 72.4)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(30)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(59.5 72.4)" text-anchor="middle"><title>&amp;kp MINUS</title>
-<rect transform="rotate(-30)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.55"/>
-<text y="5" font-size="14">−</text>
-</g>
-<g transform="translate(108.0 64.8)" text-anchor="middle"><title>&amp;kp N0</title>
-<rect transform="rotate(-15)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.55"/>
-<text y="5" font-size="14">0</text>
-</g>
-<g transform="translate(155.1 58.7)" text-anchor="middle"><title>&amp;kp DOT</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ffbd70" stroke-opacity="0.55"/>
-<text y="5" font-size="14">.</text>
-</g>
-</g>
-<g transform="translate(320 929)">
-<text x="-290" y="-116" font-size="19" font-weight="600" fill="#ba99ff">Sym</text>
-<g transform="translate(-268.1 -41.4)" text-anchor="middle"><title>&amp;bootloader</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Boot</text>
-</g>
-<g transform="translate(-225.8 -69.6)" text-anchor="middle"><title>&amp;lock_tap</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.55"/>
-<text y="0" font-size="14">Tap</text>
-<text y="12" font-size="10" fill="#ba99ff">2×</text>
-</g>
-<g transform="translate(-183.5 -83.7)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(-141.2 -68.1)" text-anchor="middle"><title>&amp;lock_base</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.55"/>
-<text y="0" font-size="14">Base</text>
-<text y="12" font-size="10" fill="#ba99ff">2×</text>
-</g>
-<g transform="translate(-98.9 -62.5)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(98.9 -62.5)" text-anchor="middle"><title>&amp;kp LBRC</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">{</text>
-</g>
-<g transform="translate(141.2 -68.1)" text-anchor="middle"><title>&amp;kp AMPS</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">&amp;</text>
-</g>
-<g transform="translate(183.5 -83.7)" text-anchor="middle"><title>&amp;kp ASTRK</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">*</text>
-</g>
-<g transform="translate(225.8 -69.6)" text-anchor="middle"><title>&amp;kp LPAR</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">(</text>
-</g>
-<g transform="translate(268.1 -41.4)" text-anchor="middle"><title>&amp;kp RBRC</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">}</text>
-</g>
-<g transform="translate(-268.1 -1.4)" text-anchor="middle"><title>&amp;kp LGUI</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">GUI</text>
-</g>
-<g transform="translate(-225.8 -29.6)" text-anchor="middle"><title>&amp;kp LALT</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Alt</text>
-</g>
-<g transform="translate(-183.5 -43.7)" text-anchor="middle"><title>&amp;kp LCTRL</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Ctrl</text>
-</g>
-<g transform="translate(-141.2 -28.2)" text-anchor="middle"><title>&amp;kp LSHFT</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.55"/>
-<text y="5" font-size="11">Shift</text>
-</g>
-<g transform="translate(-98.9 -22.6)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(98.9 -22.6)" text-anchor="middle"><title>&amp;kp PLUS</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">+</text>
-</g>
-<g transform="translate(141.2 -28.2)" text-anchor="middle"><title>&amp;kp DLLR</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">$</text>
-</g>
-<g transform="translate(183.5 -43.7)" text-anchor="middle"><title>&amp;kp PRCNT</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">%</text>
-</g>
-<g transform="translate(225.8 -29.6)" text-anchor="middle"><title>&amp;kp CARET</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">^</text>
-</g>
-<g transform="translate(268.1 -1.4)" text-anchor="middle"><title>&amp;kp COLON</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">:</text>
-</g>
-<g transform="translate(-268.1 38.5)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(-225.8 10.3)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(-183.5 -3.8)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(-141.2 11.8)" text-anchor="middle"><title>&amp;tog SYM</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.55"/>
-<text y="0" font-size="14">Sym</text>
-<text y="12" font-size="10" fill="#ba99ff">Toggle</text>
-</g>
-<g transform="translate(-98.9 17.4)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(98.9 17.4)" text-anchor="middle"><title>&amp;kp PIPE</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">|</text>
-</g>
-<g transform="translate(141.2 11.8)" text-anchor="middle"><title>&amp;kp EXCL</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">!</text>
-</g>
-<g transform="translate(183.5 -3.8)" text-anchor="middle"><title>&amp;kp AT</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">@</text>
-</g>
-<g transform="translate(225.8 10.3)" text-anchor="middle"><title>&amp;kp HASH</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">#</text>
-</g>
-<g transform="translate(268.1 38.5)" text-anchor="middle"><title>&amp;kp TILDE</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">~</text>
-</g>
-<g transform="translate(-155.1 58.7)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(-108.0 64.8)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(15)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(-59.5 72.4)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(30)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(59.5 72.4)" text-anchor="middle"><title>&amp;kp UNDER</title>
-<rect transform="rotate(-30)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">_</text>
-</g>
-<g transform="translate(108.0 64.8)" text-anchor="middle"><title>&amp;kp LPAR</title>
-<rect transform="rotate(-15)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">(</text>
-</g>
-<g transform="translate(155.1 58.7)" text-anchor="middle"><title>&amp;kp RPAR</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ba99ff" stroke-opacity="0.55"/>
-<text y="5" font-size="14">)</text>
-</g>
-</g>
-<g transform="translate(960 929)">
-<text x="-290" y="-116" font-size="19" font-weight="600" fill="#ff917e">Fun</text>
-<g transform="translate(-268.1 -41.4)" text-anchor="middle"><title>&amp;bootloader</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Boot</text>
-</g>
-<g transform="translate(-225.8 -69.6)" text-anchor="middle"><title>&amp;lock_tap</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.55"/>
-<text y="0" font-size="14">Tap</text>
-<text y="12" font-size="10" fill="#ff917e">2×</text>
-</g>
-<g transform="translate(-183.5 -83.7)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(-141.2 -68.1)" text-anchor="middle"><title>&amp;lock_base</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.55"/>
-<text y="0" font-size="14">Base</text>
-<text y="12" font-size="10" fill="#ff917e">2×</text>
-</g>
-<g transform="translate(-98.9 -62.5)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(98.9 -62.5)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(141.2 -68.1)" text-anchor="middle"><title>&amp;kp F7</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.55"/>
-<text y="5" font-size="14">F7</text>
-</g>
-<g transform="translate(183.5 -83.7)" text-anchor="middle"><title>&amp;kp F8</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.55"/>
-<text y="5" font-size="14">F8</text>
-</g>
-<g transform="translate(225.8 -69.6)" text-anchor="middle"><title>&amp;kp F9</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.55"/>
-<text y="5" font-size="14">F9</text>
-</g>
-<g transform="translate(268.1 -41.4)" text-anchor="middle"><title>&amp;kp F12</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.55"/>
-<text y="5" font-size="14">F12</text>
-</g>
-<g transform="translate(-268.1 -1.4)" text-anchor="middle"><title>&amp;kp LGUI</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.55"/>
-<text y="5" font-size="14">GUI</text>
-</g>
-<g transform="translate(-225.8 -29.6)" text-anchor="middle"><title>&amp;kp LALT</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Alt</text>
-</g>
-<g transform="translate(-183.5 -43.7)" text-anchor="middle"><title>&amp;kp LCTRL</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Ctrl</text>
-</g>
-<g transform="translate(-141.2 -28.2)" text-anchor="middle"><title>&amp;kp LSHFT</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.55"/>
-<text y="5" font-size="11">Shift</text>
-</g>
-<g transform="translate(-98.9 -22.6)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(98.9 -22.6)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(141.2 -28.2)" text-anchor="middle"><title>&amp;kp F4</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.55"/>
-<text y="5" font-size="14">F4</text>
-</g>
-<g transform="translate(183.5 -43.7)" text-anchor="middle"><title>&amp;kp F5</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.55"/>
-<text y="5" font-size="14">F5</text>
-</g>
-<g transform="translate(225.8 -29.6)" text-anchor="middle"><title>&amp;kp F6</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.55"/>
-<text y="5" font-size="14">F6</text>
-</g>
-<g transform="translate(268.1 -1.4)" text-anchor="middle"><title>&amp;kp F11</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.55"/>
-<text y="5" font-size="14">F11</text>
-</g>
-<g transform="translate(-268.1 38.5)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(-225.8 10.3)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(-183.5 -3.8)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(-141.2 11.8)" text-anchor="middle"><title>&amp;tog FUN</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.55"/>
-<text y="0" font-size="14">Fun</text>
-<text y="12" font-size="10" fill="#ff917e">Toggle</text>
-</g>
-<g transform="translate(-98.9 17.4)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(98.9 17.4)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(141.2 11.8)" text-anchor="middle"><title>&amp;kp F1</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.55"/>
-<text y="5" font-size="14">F1</text>
-</g>
-<g transform="translate(183.5 -3.8)" text-anchor="middle"><title>&amp;kp F2</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.55"/>
-<text y="5" font-size="14">F2</text>
-</g>
-<g transform="translate(225.8 10.3)" text-anchor="middle"><title>&amp;kp F3</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.55"/>
-<text y="5" font-size="14">F3</text>
-</g>
-<g transform="translate(268.1 38.5)" text-anchor="middle"><title>&amp;kp F10</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.55"/>
-<text y="5" font-size="14">F10</text>
-</g>
-<g transform="translate(-155.1 58.7)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(-108.0 64.8)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(15)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(-59.5 72.4)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(30)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
-</g>
-<g transform="translate(59.5 72.4)" text-anchor="middle"><title>&amp;kp TAB</title>
-<rect transform="rotate(-30)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.55"/>
-<text y="5" font-size="14">Tab</text>
-</g>
-<g transform="translate(108.0 64.8)" text-anchor="middle"><title>&amp;kp SPACE</title>
-<rect transform="rotate(-15)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.55"/>
-<text y="5" font-size="11">Space</text>
-</g>
-<g transform="translate(155.1 58.7)" text-anchor="middle"><title>&amp;none</title>
-<rect transform="rotate(0)" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="#ff917e" stroke-opacity="0.1"/>
-<text y="5" font-size="14"></text>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-144 0 288 1056" font-family="Arial,sans-serif" text-anchor="middle" font-weight="600" fill="#fafbf7">
+<title>Chocofi · Base, Tap, Nav, Mouse, Media, Num, Sym, Fun</title>
+<defs>
+<linearGradient id="olive" x2="0" y2="1">
+<stop offset="0.0" stop-color="#61693f"/>
+<stop offset="0.5" stop-color="#47512d"/>
+<stop offset="1.0" stop-color="#394323"/>
+</linearGradient>
+<linearGradient id="panel" x2="0" y2="1">
+<stop offset="0.0" stop-color="#373939"/>
+<stop offset="0.5" stop-color="#202325"/>
+<stop offset="1.0" stop-color="#2b2e2f"/>
+</linearGradient>
+<linearGradient id="rim" x2="0" y2="1">
+<stop offset="0.0" stop-color="#50524f"/>
+<stop offset="0.25" stop-color="#323432"/>
+<stop offset="0.5" stop-color="#242523"/>
+<stop offset="0.75" stop-color="#353634"/>
+<stop offset="1.0" stop-color="#151614"/>
+</linearGradient>
+<linearGradient id="dish" x2="0" y2="1">
+<stop offset="0.0" stop-color="#121312"/>
+<stop offset="0.5" stop-color="#191a19"/>
+<stop offset="1.0" stop-color="#222422"/>
+</linearGradient>
+<g id="case" transform="translate(-205 -89)">
+<path d="M77 62H95V50H113V44H131V50.5H149V53H188.5V112L175 134.2 160 126 143 121.5H124.5L112.5 101H95V113H77Z"
+  fill="url(#olive)" stroke="#798254" stroke-width="2" stroke-linejoin="round" paint-order="stroke"/>
+<rect x="168" y="55.5" width="18.8" height="43" rx="2" fill="url(#panel)" stroke="#111518" stroke-width=".8"/>
+<rect x="170.4" y="61.5" width="14" height="19" rx="1" fill="#111516"/>
+<path d="M173.4 71v-3.5m2 3.5v-6.5m2 6.5v-8m2 8v-5m2 5v-3" stroke="#c2d38c" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M173 84h9m-9 1.4h9m-9 1.4h9m-9 1.4h9m-9 1.4h9" stroke="#111518" stroke-width=".6"/>
+<rect x="176.4" y="93" width="2" height=".8" rx=".4" fill="#d3ec9a"/>
+<circle cx="170.4" cy="58.5" r=".7" fill="#161817" stroke="#999" stroke-width=".4"/>
+<circle cx="170.4" cy="95.5" r=".7" fill="#161817" stroke="#999" stroke-width=".4"/>
+<circle cx="184.4" cy="58.5" r=".7" fill="#161817" stroke="#999" stroke-width=".4"/>
+<circle cx="184.4" cy="95.5" r=".7" fill="#161817" stroke="#999" stroke-width=".4"/>
+</g>
+<g id="cap">
+<rect x="-8.65" y="-8.125" width="17.3" height="16.25" rx="2.2" fill="#10110e"/>
+<rect x="-7.800000000000001" y="-7.275" width="15.600000000000001" height="14.55" rx="2.2" fill="#585a57"/>
+<rect x="-7.500000000000001" y="-6.9750000000000005" width="15.000000000000002" height="13.950000000000001" rx="2.2" fill="url(#rim)"/>
+<rect x="-6.750000000000001" y="-6.2250000000000005" width="13.500000000000002" height="12.450000000000001" rx="2.2" fill="url(#dish)"/>
+</g>
+<g id="thumb">
+<rect x="-8.65" y="-12.15" width="17.3" height="24.3" rx="2.2" fill="#10110e"/>
+<rect x="-7.800000000000001" y="-11.3" width="15.600000000000001" height="22.6" rx="2.2" fill="#585a57"/>
+<rect x="-7.500000000000001" y="-11.0" width="15.000000000000002" height="22.0" rx="2.2" fill="url(#rim)"/>
+<rect x="-6.750000000000001" y="-10.25" width="13.500000000000002" height="20.5" rx="2.2" fill="url(#dish)"/>
+</g>
+</defs>
+<rect x="-144" width="100%" height="100%" rx="4" fill="#111314"/>
+<g transform="translate(0 71)">
+<text y="-57" font-size="6" fill="#bcdf8f">Base</text>
+<g transform="rotate(9 -72 0)">
+<use xlink:href="#case" transform="scale(1 1)"/>
+<text x="-27.6" y="-11.7" font-size="2.8">ZMK</text></g>
+<g transform="rotate(-9 72 0)">
+<use xlink:href="#case" transform="scale(-1 1)"/>
+<text x="27.6" y="-11.7" font-size="2.8">BASE</text></g>
+<g transform="rotate(9 -72 0) translate(-119.09 -18.60) rotate(0)"><title>&amp;kp Q</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">Q</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-101.09 -30.60) rotate(0)"><title>&amp;kp W</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">W</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-83.09 -36.60) rotate(0)"><title>&amp;kp F</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">F</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-65.09 -29.98) rotate(0)"><title>&amp;kp P</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">P</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-47.09 -27.60) rotate(0)"><title>&amp;kp B</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">B</text>
+</g>
+<g transform="rotate(-9 72 0) translate(47.09 -27.60) rotate(0)"><title>&amp;kp J</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">J</text>
+</g>
+<g transform="rotate(-9 72 0) translate(65.09 -29.98) rotate(0)"><title>&amp;kp L</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">L</text>
+</g>
+<g transform="rotate(-9 72 0) translate(83.09 -36.60) rotate(0)"><title>&amp;kp U</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">U</text>
+</g>
+<g transform="rotate(-9 72 0) translate(101.09 -30.60) rotate(0)"><title>&amp;kp Y</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">Y</text>
+</g>
+<g transform="rotate(-9 72 0) translate(119.09 -18.60) rotate(0)"><title>&amp;kp SQT</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">&#x27;</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-119.09 -1.60) rotate(0)"><title>&amp;hm LGUI A</title>
+<use xlink:href="#cap"/>
+<text y="0.20" font-size="6">A</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">GUI</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-101.09 -13.60) rotate(0)"><title>&amp;hm LALT R</title>
+<use xlink:href="#cap"/>
+<text y="0.20" font-size="6">R</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">Alt</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-83.09 -19.60) rotate(0)"><title>&amp;hm LCTRL S</title>
+<use xlink:href="#cap"/>
+<text y="0.20" font-size="6">S</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">Ctrl</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-65.09 -12.98) rotate(0)"><title>&amp;hm LSHFT T</title>
+<use xlink:href="#cap"/>
+<text y="0.20" font-size="6">T</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">Shift</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-47.09 -10.60) rotate(0)"><title>&amp;kp G</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">G</text>
+</g>
+<g transform="rotate(-9 72 0) translate(47.09 -10.60) rotate(0)"><title>&amp;kp M</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">M</text>
+</g>
+<g transform="rotate(-9 72 0) translate(65.09 -12.98) rotate(0)"><title>&amp;hm LSHFT N</title>
+<use xlink:href="#cap"/>
+<text y="0.20" font-size="6">N</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">Shift</text>
+</g>
+<g transform="rotate(-9 72 0) translate(83.09 -19.60) rotate(0)"><title>&amp;hm LCTRL E</title>
+<use xlink:href="#cap"/>
+<text y="0.20" font-size="6">E</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">Ctrl</text>
+</g>
+<g transform="rotate(-9 72 0) translate(101.09 -13.60) rotate(0)"><title>&amp;hm LALT I</title>
+<use xlink:href="#cap"/>
+<text y="0.20" font-size="6">I</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">Alt</text>
+</g>
+<g transform="rotate(-9 72 0) translate(119.09 -1.60) rotate(0)"><title>&amp;hm LGUI O</title>
+<use xlink:href="#cap"/>
+<text y="0.20" font-size="6">O</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">GUI</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-119.09 15.40) rotate(0)"><title>&amp;kp Z</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">Z</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-101.09 3.40) rotate(0)"><title>&amp;kp X</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">X</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-83.09 -2.60) rotate(0)"><title>&amp;kp C</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">C</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-65.09 4.02) rotate(0)"><title>&amp;kp D</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">D</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-47.09 6.40) rotate(0)"><title>&amp;kp V</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">V</text>
+</g>
+<g transform="rotate(-9 72 0) translate(47.09 6.40) rotate(0)"><title>&amp;kp K</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">K</text>
+</g>
+<g transform="rotate(-9 72 0) translate(65.09 4.02) rotate(0)"><title>&amp;kp H</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">H</text>
+</g>
+<g transform="rotate(-9 72 0) translate(83.09 -2.60) rotate(0)"><title>&amp;kp COMMA</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">,</text>
+</g>
+<g transform="rotate(-9 72 0) translate(101.09 3.40) rotate(0)"><title>&amp;kp DOT</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">.</text>
+</g>
+<g transform="rotate(-9 72 0) translate(119.09 15.40) rotate(0)"><title>&amp;kp SLASH</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">/</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-70.99 23.99) rotate(0)"><title>&amp;layer_tap FUN DEL</title>
+<use xlink:href="#cap"/>
+<text y="-0.32" font-size="4.5">Del</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">Fun</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-50.94 26.58) rotate(15)"><title>&amp;layer_tap NUM BSPC</title>
+<use xlink:href="#cap"/>
+<text y="-0.50" font-size="4">Bksp</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">Num</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-30.34 29.79) rotate(30)"><title>&amp;layer_tap SYM RET</title>
+<use xlink:href="#thumb"/>
+<text y="-0.68" font-size="3.5">Enter</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">Sym</text>
+</g>
+<g transform="rotate(-9 72 0) translate(30.34 29.79) rotate(-30)"><title>&amp;layer_tap MOUSE TAB</title>
+<use xlink:href="#thumb"/>
+<text y="-0.32" font-size="4.5">Tab</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">Mouse</text>
+</g>
+<g transform="rotate(-9 72 0) translate(50.94 26.58) rotate(-15)"><title>&amp;layer_tap NAV SPACE</title>
+<use xlink:href="#cap"/>
+<text y="-0.68" font-size="3.5">Space</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">Nav</text>
+</g>
+<g transform="rotate(-9 72 0) translate(70.99 23.99) rotate(0)"><title>&amp;layer_tap MEDIA ESC</title>
+<use xlink:href="#cap"/>
+<text y="-0.32" font-size="4.5">Esc</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">Media</text>
+</g>
+</g>
+<g transform="translate(0 203)">
+<text y="-57" font-size="6" fill="#bcdf8f">Tap</text>
+<g transform="rotate(9 -72 0)">
+<use xlink:href="#case" transform="scale(1 1)"/>
+<text x="-27.6" y="-11.7" font-size="2.8">ZMK</text></g>
+<g transform="rotate(-9 72 0)">
+<use xlink:href="#case" transform="scale(-1 1)"/>
+<text x="27.6" y="-11.7" font-size="2.8">TAP</text></g>
+<g transform="rotate(9 -72 0) translate(-119.09 -18.60) rotate(0)"><title>&amp;kp Q</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">Q</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-101.09 -30.60) rotate(0)"><title>&amp;kp W</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">W</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-83.09 -36.60) rotate(0)"><title>&amp;kp F</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">F</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-65.09 -29.98) rotate(0)"><title>&amp;kp P</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">P</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-47.09 -27.60) rotate(0)"><title>&amp;kp B</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">B</text>
+</g>
+<g transform="rotate(-9 72 0) translate(47.09 -27.60) rotate(0)"><title>&amp;kp J</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">J</text>
+</g>
+<g transform="rotate(-9 72 0) translate(65.09 -29.98) rotate(0)"><title>&amp;kp L</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">L</text>
+</g>
+<g transform="rotate(-9 72 0) translate(83.09 -36.60) rotate(0)"><title>&amp;kp U</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">U</text>
+</g>
+<g transform="rotate(-9 72 0) translate(101.09 -30.60) rotate(0)"><title>&amp;kp Y</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">Y</text>
+</g>
+<g transform="rotate(-9 72 0) translate(119.09 -18.60) rotate(0)"><title>&amp;kp SQT</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">&#x27;</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-119.09 -1.60) rotate(0)"><title>&amp;kp A</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">A</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-101.09 -13.60) rotate(0)"><title>&amp;kp R</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">R</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-83.09 -19.60) rotate(0)"><title>&amp;kp S</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">S</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-65.09 -12.98) rotate(0)"><title>&amp;kp T</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">T</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-47.09 -10.60) rotate(0)"><title>&amp;kp G</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">G</text>
+</g>
+<g transform="rotate(-9 72 0) translate(47.09 -10.60) rotate(0)"><title>&amp;kp M</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">M</text>
+</g>
+<g transform="rotate(-9 72 0) translate(65.09 -12.98) rotate(0)"><title>&amp;kp N</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">N</text>
+</g>
+<g transform="rotate(-9 72 0) translate(83.09 -19.60) rotate(0)"><title>&amp;kp E</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">E</text>
+</g>
+<g transform="rotate(-9 72 0) translate(101.09 -13.60) rotate(0)"><title>&amp;kp I</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">I</text>
+</g>
+<g transform="rotate(-9 72 0) translate(119.09 -1.60) rotate(0)"><title>&amp;kp O</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">O</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-119.09 15.40) rotate(0)"><title>&amp;kp Z</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">Z</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-101.09 3.40) rotate(0)"><title>&amp;kp X</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">X</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-83.09 -2.60) rotate(0)"><title>&amp;kp C</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">C</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-65.09 4.02) rotate(0)"><title>&amp;kp D</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">D</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-47.09 6.40) rotate(0)"><title>&amp;kp V</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">V</text>
+</g>
+<g transform="rotate(-9 72 0) translate(47.09 6.40) rotate(0)"><title>&amp;kp K</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">K</text>
+</g>
+<g transform="rotate(-9 72 0) translate(65.09 4.02) rotate(0)"><title>&amp;kp H</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">H</text>
+</g>
+<g transform="rotate(-9 72 0) translate(83.09 -2.60) rotate(0)"><title>&amp;kp COMMA</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">,</text>
+</g>
+<g transform="rotate(-9 72 0) translate(101.09 3.40) rotate(0)"><title>&amp;kp DOT</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">.</text>
+</g>
+<g transform="rotate(-9 72 0) translate(119.09 15.40) rotate(0)"><title>&amp;kp SLASH</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">/</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-70.99 23.99) rotate(0)"><title>&amp;kp DEL</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">Del</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-50.94 26.58) rotate(15)"><title>&amp;kp BSPC</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">Bksp</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-30.34 29.79) rotate(30)"><title>&amp;kp RET</title>
+<use xlink:href="#thumb"/>
+<text y="1.22" font-size="3.5">Enter</text>
+</g>
+<g transform="rotate(-9 72 0) translate(30.34 29.79) rotate(-30)"><title>&amp;kp TAB</title>
+<use xlink:href="#thumb"/>
+<text y="1.57" font-size="4.5">Tab</text>
+</g>
+<g transform="rotate(-9 72 0) translate(50.94 26.58) rotate(-15)"><title>&amp;kp SPACE</title>
+<use xlink:href="#cap"/>
+<text y="1.22" font-size="3.5">Space</text>
+</g>
+<g transform="rotate(-9 72 0) translate(70.99 23.99) rotate(0)"><title>&amp;kp ESC</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">Esc</text>
+</g>
+</g>
+<g transform="translate(0 335)">
+<text y="-57" font-size="6" fill="#bcdf8f">Nav</text>
+<g transform="rotate(9 -72 0)">
+<use xlink:href="#case" transform="scale(1 1)"/>
+<text x="-27.6" y="-11.7" font-size="2.8">ZMK</text></g>
+<g transform="rotate(-9 72 0)">
+<use xlink:href="#case" transform="scale(-1 1)"/>
+<text x="27.6" y="-11.7" font-size="2.8">NAV</text></g>
+<g transform="rotate(9 -72 0) translate(-119.09 -18.60) rotate(0)"><title>&amp;kp HOME</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">Home</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-101.09 -30.60) rotate(0)"><title>&amp;kp PG_DN</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">PgDn</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-83.09 -36.60) rotate(0)"><title>&amp;kp PG_UP</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">PgUp</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-65.09 -29.98) rotate(0)"><title>&amp;kp END</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">End</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-47.09 -27.60) rotate(0)"><title>&amp;kp INS</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">Ins</text>
+</g>
+<g transform="rotate(-9 72 0) translate(47.09 -27.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(65.09 -29.98) rotate(0)"><title>&amp;lock_base</title>
+<use xlink:href="#cap"/>
+<text y="-0.50" font-size="4">Base</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">2×</text>
+</g>
+<g transform="rotate(-9 72 0) translate(83.09 -36.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(101.09 -30.60) rotate(0)"><title>&amp;lock_tap</title>
+<use xlink:href="#cap"/>
+<text y="-0.32" font-size="4.5">Tap</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">2×</text>
+</g>
+<g transform="rotate(-9 72 0) translate(119.09 -18.60) rotate(0)"><title>&amp;bootloader</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">Boot</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-119.09 -1.60) rotate(0)"><title>&amp;kp LEFT</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">←</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-101.09 -13.60) rotate(0)"><title>&amp;kp DOWN</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">↓</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-83.09 -19.60) rotate(0)"><title>&amp;kp UP</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">↑</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-65.09 -12.98) rotate(0)"><title>&amp;kp RIGHT</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">→</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-47.09 -10.60) rotate(0)"><title>&amp;caps_or_word</title>
+<use xlink:href="#cap"/>
+<text y="1.22" font-size="3.5">CapsW</text>
+</g>
+<g transform="rotate(-9 72 0) translate(47.09 -10.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(65.09 -12.98) rotate(0)"><title>&amp;kp LSHFT</title>
+<use xlink:href="#cap"/>
+<text y="1.22" font-size="3.5">Shift</text>
+</g>
+<g transform="rotate(-9 72 0) translate(83.09 -19.60) rotate(0)"><title>&amp;kp LCTRL</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">Ctrl</text>
+</g>
+<g transform="rotate(-9 72 0) translate(101.09 -13.60) rotate(0)"><title>&amp;kp LALT</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">Alt</text>
+</g>
+<g transform="rotate(-9 72 0) translate(119.09 -1.60) rotate(0)"><title>&amp;kp LGUI</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">GUI</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-119.09 15.40) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(9 -72 0) translate(-101.09 3.40) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(9 -72 0) translate(-83.09 -2.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(9 -72 0) translate(-65.09 4.02) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(9 -72 0) translate(-47.09 6.40) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(47.09 6.40) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(65.09 4.02) rotate(0)"><title>&amp;tog NAV</title>
+<use xlink:href="#cap"/>
+<text y="-0.32" font-size="4.5">Nav</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">Toggle</text>
+</g>
+<g transform="rotate(-9 72 0) translate(83.09 -2.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(101.09 3.40) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(119.09 15.40) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(9 -72 0) translate(-70.99 23.99) rotate(0)"><title>&amp;kp DEL</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">Del</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-50.94 26.58) rotate(15)"><title>&amp;kp BSPC</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">Bksp</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-30.34 29.79) rotate(30)"><title>&amp;kp RET</title>
+<use xlink:href="#thumb"/>
+<text y="1.22" font-size="3.5">Enter</text>
+</g>
+<g transform="rotate(-9 72 0) translate(30.34 29.79) rotate(-30)"><title>&amp;none</title>
+<use xlink:href="#thumb"/>
+</g>
+<g transform="rotate(-9 72 0) translate(50.94 26.58) rotate(-15)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(70.99 23.99) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+</g>
+<g transform="translate(0 467)">
+<text y="-57" font-size="6" fill="#bcdf8f">Mouse</text>
+<g transform="rotate(9 -72 0)">
+<use xlink:href="#case" transform="scale(1 1)"/>
+<text x="-27.6" y="-11.7" font-size="2.8">ZMK</text></g>
+<g transform="rotate(-9 72 0)">
+<use xlink:href="#case" transform="scale(-1 1)"/>
+<text x="27.6" y="-11.7" font-size="2.8">MOUSE</text></g>
+<g transform="rotate(9 -72 0) translate(-119.09 -18.60) rotate(0)"><title>&amp;msc SCRL_LEFT</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">Wh←</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-101.09 -30.60) rotate(0)"><title>&amp;msc SCRL_DOWN</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">Wh↓</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-83.09 -36.60) rotate(0)"><title>&amp;msc SCRL_UP</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">Wh↑</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-65.09 -29.98) rotate(0)"><title>&amp;msc SCRL_RIGHT</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">Wh→</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-47.09 -27.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(47.09 -27.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(65.09 -29.98) rotate(0)"><title>&amp;lock_base</title>
+<use xlink:href="#cap"/>
+<text y="-0.50" font-size="4">Base</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">2×</text>
+</g>
+<g transform="rotate(-9 72 0) translate(83.09 -36.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(101.09 -30.60) rotate(0)"><title>&amp;lock_tap</title>
+<use xlink:href="#cap"/>
+<text y="-0.32" font-size="4.5">Tap</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">2×</text>
+</g>
+<g transform="rotate(-9 72 0) translate(119.09 -18.60) rotate(0)"><title>&amp;bootloader</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">Boot</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-119.09 -1.60) rotate(0)"><title>&amp;mmv MOVE_LEFT</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">←</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-101.09 -13.60) rotate(0)"><title>&amp;mmv MOVE_DOWN</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">↓</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-83.09 -19.60) rotate(0)"><title>&amp;mmv MOVE_UP</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">↑</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-65.09 -12.98) rotate(0)"><title>&amp;mmv MOVE_RIGHT</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">→</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-47.09 -10.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(47.09 -10.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(65.09 -12.98) rotate(0)"><title>&amp;kp LSHFT</title>
+<use xlink:href="#cap"/>
+<text y="1.22" font-size="3.5">Shift</text>
+</g>
+<g transform="rotate(-9 72 0) translate(83.09 -19.60) rotate(0)"><title>&amp;kp LCTRL</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">Ctrl</text>
+</g>
+<g transform="rotate(-9 72 0) translate(101.09 -13.60) rotate(0)"><title>&amp;kp LALT</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">Alt</text>
+</g>
+<g transform="rotate(-9 72 0) translate(119.09 -1.60) rotate(0)"><title>&amp;kp LGUI</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">GUI</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-119.09 15.40) rotate(0)"><title>&amp;kp HOME</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">Home</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-101.09 3.40) rotate(0)"><title>&amp;kp PG_DN</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">PgDn</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-83.09 -2.60) rotate(0)"><title>&amp;kp PG_UP</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">PgUp</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-65.09 4.02) rotate(0)"><title>&amp;kp END</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">End</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-47.09 6.40) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(47.09 6.40) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(65.09 4.02) rotate(0)"><title>&amp;tog MOUSE</title>
+<use xlink:href="#cap"/>
+<text y="-0.68" font-size="3.5">Mouse</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">Toggle</text>
+</g>
+<g transform="rotate(-9 72 0) translate(83.09 -2.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(101.09 3.40) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(119.09 15.40) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(9 -72 0) translate(-70.99 23.99) rotate(0)"><title>&amp;mkp MB3</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">Btn3</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-50.94 26.58) rotate(15)"><title>&amp;mkp MB1</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">Btn1</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-30.34 29.79) rotate(30)"><title>&amp;mkp MB2</title>
+<use xlink:href="#thumb"/>
+<text y="1.40" font-size="4">Btn2</text>
+</g>
+<g transform="rotate(-9 72 0) translate(30.34 29.79) rotate(-30)"><title>&amp;none</title>
+<use xlink:href="#thumb"/>
+</g>
+<g transform="rotate(-9 72 0) translate(50.94 26.58) rotate(-15)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(70.99 23.99) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+</g>
+<g transform="translate(0 599)">
+<text y="-57" font-size="6" fill="#bcdf8f">Media</text>
+<g transform="rotate(9 -72 0)">
+<use xlink:href="#case" transform="scale(1 1)"/>
+<text x="-27.6" y="-11.7" font-size="2.8">ZMK</text></g>
+<g transform="rotate(-9 72 0)">
+<use xlink:href="#case" transform="scale(-1 1)"/>
+<text x="27.6" y="-11.7" font-size="2.8">MEDIA</text></g>
+<g transform="rotate(9 -72 0) translate(-119.09 -18.60) rotate(0)"><title>&amp;rgb_ug RGB_EFF</title>
+<use xlink:href="#cap"/>
+<text y="1.75" font-size="5">FX</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-101.09 -30.60) rotate(0)"><title>&amp;rgb_ug RGB_HUI</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">Hue+</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-83.09 -36.60) rotate(0)"><title>&amp;rgb_ug RGB_SAI</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">Sat+</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-65.09 -29.98) rotate(0)"><title>&amp;rgb_ug RGB_BRI</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">Bri+</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-47.09 -27.60) rotate(0)"><title>&amp;rgb_ug RGB_TOG</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">RGB</text>
+</g>
+<g transform="rotate(-9 72 0) translate(47.09 -27.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(65.09 -29.98) rotate(0)"><title>&amp;lock_base</title>
+<use xlink:href="#cap"/>
+<text y="-0.50" font-size="4">Base</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">2×</text>
+</g>
+<g transform="rotate(-9 72 0) translate(83.09 -36.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(101.09 -30.60) rotate(0)"><title>&amp;lock_tap</title>
+<use xlink:href="#cap"/>
+<text y="-0.32" font-size="4.5">Tap</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">2×</text>
+</g>
+<g transform="rotate(-9 72 0) translate(119.09 -18.60) rotate(0)"><title>&amp;bootloader</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">Boot</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-119.09 -1.60) rotate(0)"><title>&amp;kp C_PREV</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">Prev</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-101.09 -13.60) rotate(0)"><title>&amp;kp C_VOL_DN</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">Vol−</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-83.09 -19.60) rotate(0)"><title>&amp;kp C_VOL_UP</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">Vol+</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-65.09 -12.98) rotate(0)"><title>&amp;kp C_NEXT</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">Next</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-47.09 -10.60) rotate(0)"><title>&amp;ext_power EP_TOG</title>
+<use xlink:href="#cap"/>
+<text y="1.22" font-size="3.5">Power</text>
+</g>
+<g transform="rotate(-9 72 0) translate(47.09 -10.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(65.09 -12.98) rotate(0)"><title>&amp;kp LSHFT</title>
+<use xlink:href="#cap"/>
+<text y="1.22" font-size="3.5">Shift</text>
+</g>
+<g transform="rotate(-9 72 0) translate(83.09 -19.60) rotate(0)"><title>&amp;kp LCTRL</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">Ctrl</text>
+</g>
+<g transform="rotate(-9 72 0) translate(101.09 -13.60) rotate(0)"><title>&amp;kp LALT</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">Alt</text>
+</g>
+<g transform="rotate(-9 72 0) translate(119.09 -1.60) rotate(0)"><title>&amp;kp LGUI</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">GUI</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-119.09 15.40) rotate(0)"><title>&amp;bt BT_SEL 0</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">BT0</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-101.09 3.40) rotate(0)"><title>&amp;bt BT_SEL 1</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">BT1</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-83.09 -2.60) rotate(0)"><title>&amp;bt BT_SEL 2</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">BT2</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-65.09 4.02) rotate(0)"><title>&amp;bt BT_SEL 3</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">BT3</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-47.09 6.40) rotate(0)"><title>&amp;out OUT_TOG</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">Out</text>
+</g>
+<g transform="rotate(-9 72 0) translate(47.09 6.40) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(65.09 4.02) rotate(0)"><title>&amp;tog MEDIA</title>
+<use xlink:href="#cap"/>
+<text y="-0.68" font-size="3.5">Media</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">Toggle</text>
+</g>
+<g transform="rotate(-9 72 0) translate(83.09 -2.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(101.09 3.40) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(119.09 15.40) rotate(0)"><title>&amp;bt BT_CLR</title>
+<use xlink:href="#cap"/>
+<text y="1.22" font-size="3.5">Clear</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-70.99 23.99) rotate(0)"><title>&amp;kp C_MUTE</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">Mute</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-50.94 26.58) rotate(15)"><title>&amp;kp C_PP</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">Play</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-30.34 29.79) rotate(30)"><title>&amp;kp C_STOP</title>
+<use xlink:href="#thumb"/>
+<text y="1.40" font-size="4">Stop</text>
+</g>
+<g transform="rotate(-9 72 0) translate(30.34 29.79) rotate(-30)"><title>&amp;none</title>
+<use xlink:href="#thumb"/>
+</g>
+<g transform="rotate(-9 72 0) translate(50.94 26.58) rotate(-15)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(70.99 23.99) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+</g>
+<g transform="translate(0 731)">
+<text y="-57" font-size="6" fill="#bcdf8f">Num</text>
+<g transform="rotate(9 -72 0)">
+<use xlink:href="#case" transform="scale(1 1)"/>
+<text x="-27.6" y="-11.7" font-size="2.8">ZMK</text></g>
+<g transform="rotate(-9 72 0)">
+<use xlink:href="#case" transform="scale(-1 1)"/>
+<text x="27.6" y="-11.7" font-size="2.8">NUM</text></g>
+<g transform="rotate(9 -72 0) translate(-119.09 -18.60) rotate(0)"><title>&amp;bootloader</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">Boot</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-101.09 -30.60) rotate(0)"><title>&amp;lock_tap</title>
+<use xlink:href="#cap"/>
+<text y="-0.32" font-size="4.5">Tap</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">2×</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-83.09 -36.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(9 -72 0) translate(-65.09 -29.98) rotate(0)"><title>&amp;lock_base</title>
+<use xlink:href="#cap"/>
+<text y="-0.50" font-size="4">Base</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">2×</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-47.09 -27.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(47.09 -27.60) rotate(0)"><title>&amp;kp LBKT</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">[</text>
+</g>
+<g transform="rotate(-9 72 0) translate(65.09 -29.98) rotate(0)"><title>&amp;kp N7</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">7</text>
+</g>
+<g transform="rotate(-9 72 0) translate(83.09 -36.60) rotate(0)"><title>&amp;kp N8</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">8</text>
+</g>
+<g transform="rotate(-9 72 0) translate(101.09 -30.60) rotate(0)"><title>&amp;kp N9</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">9</text>
+</g>
+<g transform="rotate(-9 72 0) translate(119.09 -18.60) rotate(0)"><title>&amp;kp RBKT</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">]</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-119.09 -1.60) rotate(0)"><title>&amp;kp LGUI</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">GUI</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-101.09 -13.60) rotate(0)"><title>&amp;kp LALT</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">Alt</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-83.09 -19.60) rotate(0)"><title>&amp;kp LCTRL</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">Ctrl</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-65.09 -12.98) rotate(0)"><title>&amp;kp LSHFT</title>
+<use xlink:href="#cap"/>
+<text y="1.22" font-size="3.5">Shift</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-47.09 -10.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(47.09 -10.60) rotate(0)"><title>&amp;kp EQUAL</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">=</text>
+</g>
+<g transform="rotate(-9 72 0) translate(65.09 -12.98) rotate(0)"><title>&amp;kp N4</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">4</text>
+</g>
+<g transform="rotate(-9 72 0) translate(83.09 -19.60) rotate(0)"><title>&amp;kp N5</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">5</text>
+</g>
+<g transform="rotate(-9 72 0) translate(101.09 -13.60) rotate(0)"><title>&amp;kp N6</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">6</text>
+</g>
+<g transform="rotate(-9 72 0) translate(119.09 -1.60) rotate(0)"><title>&amp;kp SEMI</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">;</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-119.09 15.40) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(9 -72 0) translate(-101.09 3.40) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(9 -72 0) translate(-83.09 -2.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(9 -72 0) translate(-65.09 4.02) rotate(0)"><title>&amp;tog NUM</title>
+<use xlink:href="#cap"/>
+<text y="-0.32" font-size="4.5">Num</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">Toggle</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-47.09 6.40) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(47.09 6.40) rotate(0)"><title>&amp;kp BSLH</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">\</text>
+</g>
+<g transform="rotate(-9 72 0) translate(65.09 4.02) rotate(0)"><title>&amp;kp N1</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">1</text>
+</g>
+<g transform="rotate(-9 72 0) translate(83.09 -2.60) rotate(0)"><title>&amp;kp N2</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">2</text>
+</g>
+<g transform="rotate(-9 72 0) translate(101.09 3.40) rotate(0)"><title>&amp;kp N3</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">3</text>
+</g>
+<g transform="rotate(-9 72 0) translate(119.09 15.40) rotate(0)"><title>&amp;kp GRAVE</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">`</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-70.99 23.99) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(9 -72 0) translate(-50.94 26.58) rotate(15)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(9 -72 0) translate(-30.34 29.79) rotate(30)"><title>&amp;none</title>
+<use xlink:href="#thumb"/>
+</g>
+<g transform="rotate(-9 72 0) translate(30.34 29.79) rotate(-30)"><title>&amp;kp MINUS</title>
+<use xlink:href="#thumb"/>
+<text y="2.10" font-size="6">−</text>
+</g>
+<g transform="rotate(-9 72 0) translate(50.94 26.58) rotate(-15)"><title>&amp;kp N0</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">0</text>
+</g>
+<g transform="rotate(-9 72 0) translate(70.99 23.99) rotate(0)"><title>&amp;kp DOT</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">.</text>
+</g>
+</g>
+<g transform="translate(0 863)">
+<text y="-57" font-size="6" fill="#bcdf8f">Sym</text>
+<g transform="rotate(9 -72 0)">
+<use xlink:href="#case" transform="scale(1 1)"/>
+<text x="-27.6" y="-11.7" font-size="2.8">ZMK</text></g>
+<g transform="rotate(-9 72 0)">
+<use xlink:href="#case" transform="scale(-1 1)"/>
+<text x="27.6" y="-11.7" font-size="2.8">SYM</text></g>
+<g transform="rotate(9 -72 0) translate(-119.09 -18.60) rotate(0)"><title>&amp;bootloader</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">Boot</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-101.09 -30.60) rotate(0)"><title>&amp;lock_tap</title>
+<use xlink:href="#cap"/>
+<text y="-0.32" font-size="4.5">Tap</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">2×</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-83.09 -36.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(9 -72 0) translate(-65.09 -29.98) rotate(0)"><title>&amp;lock_base</title>
+<use xlink:href="#cap"/>
+<text y="-0.50" font-size="4">Base</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">2×</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-47.09 -27.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(47.09 -27.60) rotate(0)"><title>&amp;kp LBRC</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">{</text>
+</g>
+<g transform="rotate(-9 72 0) translate(65.09 -29.98) rotate(0)"><title>&amp;kp AMPS</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">&amp;</text>
+</g>
+<g transform="rotate(-9 72 0) translate(83.09 -36.60) rotate(0)"><title>&amp;kp ASTRK</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">*</text>
+</g>
+<g transform="rotate(-9 72 0) translate(101.09 -30.60) rotate(0)"><title>&amp;kp LPAR</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">(</text>
+</g>
+<g transform="rotate(-9 72 0) translate(119.09 -18.60) rotate(0)"><title>&amp;kp RBRC</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">}</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-119.09 -1.60) rotate(0)"><title>&amp;kp LGUI</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">GUI</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-101.09 -13.60) rotate(0)"><title>&amp;kp LALT</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">Alt</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-83.09 -19.60) rotate(0)"><title>&amp;kp LCTRL</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">Ctrl</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-65.09 -12.98) rotate(0)"><title>&amp;kp LSHFT</title>
+<use xlink:href="#cap"/>
+<text y="1.22" font-size="3.5">Shift</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-47.09 -10.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(47.09 -10.60) rotate(0)"><title>&amp;kp PLUS</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">+</text>
+</g>
+<g transform="rotate(-9 72 0) translate(65.09 -12.98) rotate(0)"><title>&amp;kp DLLR</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">$</text>
+</g>
+<g transform="rotate(-9 72 0) translate(83.09 -19.60) rotate(0)"><title>&amp;kp PRCNT</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">%</text>
+</g>
+<g transform="rotate(-9 72 0) translate(101.09 -13.60) rotate(0)"><title>&amp;kp CARET</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">^</text>
+</g>
+<g transform="rotate(-9 72 0) translate(119.09 -1.60) rotate(0)"><title>&amp;kp COLON</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">:</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-119.09 15.40) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(9 -72 0) translate(-101.09 3.40) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(9 -72 0) translate(-83.09 -2.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(9 -72 0) translate(-65.09 4.02) rotate(0)"><title>&amp;tog SYM</title>
+<use xlink:href="#cap"/>
+<text y="-0.32" font-size="4.5">Sym</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">Toggle</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-47.09 6.40) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(47.09 6.40) rotate(0)"><title>&amp;kp PIPE</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">|</text>
+</g>
+<g transform="rotate(-9 72 0) translate(65.09 4.02) rotate(0)"><title>&amp;kp EXCL</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">!</text>
+</g>
+<g transform="rotate(-9 72 0) translate(83.09 -2.60) rotate(0)"><title>&amp;kp AT</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">@</text>
+</g>
+<g transform="rotate(-9 72 0) translate(101.09 3.40) rotate(0)"><title>&amp;kp HASH</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">#</text>
+</g>
+<g transform="rotate(-9 72 0) translate(119.09 15.40) rotate(0)"><title>&amp;kp TILDE</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">~</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-70.99 23.99) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(9 -72 0) translate(-50.94 26.58) rotate(15)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(9 -72 0) translate(-30.34 29.79) rotate(30)"><title>&amp;none</title>
+<use xlink:href="#thumb"/>
+</g>
+<g transform="rotate(-9 72 0) translate(30.34 29.79) rotate(-30)"><title>&amp;kp UNDER</title>
+<use xlink:href="#thumb"/>
+<text y="2.10" font-size="6">_</text>
+</g>
+<g transform="rotate(-9 72 0) translate(50.94 26.58) rotate(-15)"><title>&amp;kp LPAR</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">(</text>
+</g>
+<g transform="rotate(-9 72 0) translate(70.99 23.99) rotate(0)"><title>&amp;kp RPAR</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">)</text>
+</g>
+</g>
+<g transform="translate(0 995)">
+<text y="-57" font-size="6" fill="#bcdf8f">Fun</text>
+<g transform="rotate(9 -72 0)">
+<use xlink:href="#case" transform="scale(1 1)"/>
+<text x="-27.6" y="-11.7" font-size="2.8">ZMK</text></g>
+<g transform="rotate(-9 72 0)">
+<use xlink:href="#case" transform="scale(-1 1)"/>
+<text x="27.6" y="-11.7" font-size="2.8">FUN</text></g>
+<g transform="rotate(9 -72 0) translate(-119.09 -18.60) rotate(0)"><title>&amp;bootloader</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">Boot</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-101.09 -30.60) rotate(0)"><title>&amp;lock_tap</title>
+<use xlink:href="#cap"/>
+<text y="-0.32" font-size="4.5">Tap</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">2×</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-83.09 -36.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(9 -72 0) translate(-65.09 -29.98) rotate(0)"><title>&amp;lock_base</title>
+<use xlink:href="#cap"/>
+<text y="-0.50" font-size="4">Base</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">2×</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-47.09 -27.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(47.09 -27.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(65.09 -29.98) rotate(0)"><title>&amp;kp F7</title>
+<use xlink:href="#cap"/>
+<text y="1.75" font-size="5">F7</text>
+</g>
+<g transform="rotate(-9 72 0) translate(83.09 -36.60) rotate(0)"><title>&amp;kp F8</title>
+<use xlink:href="#cap"/>
+<text y="1.75" font-size="5">F8</text>
+</g>
+<g transform="rotate(-9 72 0) translate(101.09 -30.60) rotate(0)"><title>&amp;kp F9</title>
+<use xlink:href="#cap"/>
+<text y="1.75" font-size="5">F9</text>
+</g>
+<g transform="rotate(-9 72 0) translate(119.09 -18.60) rotate(0)"><title>&amp;kp F12</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">F12</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-119.09 -1.60) rotate(0)"><title>&amp;kp LGUI</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">GUI</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-101.09 -13.60) rotate(0)"><title>&amp;kp LALT</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">Alt</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-83.09 -19.60) rotate(0)"><title>&amp;kp LCTRL</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">Ctrl</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-65.09 -12.98) rotate(0)"><title>&amp;kp LSHFT</title>
+<use xlink:href="#cap"/>
+<text y="1.22" font-size="3.5">Shift</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-47.09 -10.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(47.09 -10.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(65.09 -12.98) rotate(0)"><title>&amp;kp F4</title>
+<use xlink:href="#cap"/>
+<text y="1.75" font-size="5">F4</text>
+</g>
+<g transform="rotate(-9 72 0) translate(83.09 -19.60) rotate(0)"><title>&amp;kp F5</title>
+<use xlink:href="#cap"/>
+<text y="1.75" font-size="5">F5</text>
+</g>
+<g transform="rotate(-9 72 0) translate(101.09 -13.60) rotate(0)"><title>&amp;kp F6</title>
+<use xlink:href="#cap"/>
+<text y="1.75" font-size="5">F6</text>
+</g>
+<g transform="rotate(-9 72 0) translate(119.09 -1.60) rotate(0)"><title>&amp;kp F11</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">F11</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-119.09 15.40) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(9 -72 0) translate(-101.09 3.40) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(9 -72 0) translate(-83.09 -2.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(9 -72 0) translate(-65.09 4.02) rotate(0)"><title>&amp;tog FUN</title>
+<use xlink:href="#cap"/>
+<text y="-0.32" font-size="4.5">Fun</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">Toggle</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-47.09 6.40) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(47.09 6.40) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(65.09 4.02) rotate(0)"><title>&amp;kp F1</title>
+<use xlink:href="#cap"/>
+<text y="1.75" font-size="5">F1</text>
+</g>
+<g transform="rotate(-9 72 0) translate(83.09 -2.60) rotate(0)"><title>&amp;kp F2</title>
+<use xlink:href="#cap"/>
+<text y="1.75" font-size="5">F2</text>
+</g>
+<g transform="rotate(-9 72 0) translate(101.09 3.40) rotate(0)"><title>&amp;kp F3</title>
+<use xlink:href="#cap"/>
+<text y="1.75" font-size="5">F3</text>
+</g>
+<g transform="rotate(-9 72 0) translate(119.09 15.40) rotate(0)"><title>&amp;kp F10</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">F10</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-70.99 23.99) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(9 -72 0) translate(-50.94 26.58) rotate(15)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(9 -72 0) translate(-30.34 29.79) rotate(30)"><title>&amp;none</title>
+<use xlink:href="#thumb"/>
+</g>
+<g transform="rotate(-9 72 0) translate(30.34 29.79) rotate(-30)"><title>&amp;kp TAB</title>
+<use xlink:href="#thumb"/>
+<text y="1.57" font-size="4.5">Tab</text>
+</g>
+<g transform="rotate(-9 72 0) translate(50.94 26.58) rotate(-15)"><title>&amp;kp SPACE</title>
+<use xlink:href="#cap"/>
+<text y="1.22" font-size="3.5">Space</text>
+</g>
+<g transform="rotate(-9 72 0) translate(70.99 23.99) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
 </g>
 </g>
 </svg>

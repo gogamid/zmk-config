@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-144 0 288 118" font-family="Arial,sans-serif" text-anchor="middle" font-weight="600" fill="#fafbf7">
+<title>Chocofi · Mouse</title>
+<defs>
+<linearGradient id="olive" x2="0" y2="1">
+<stop offset="0.0" stop-color="#61693f"/>
+<stop offset="0.5" stop-color="#47512d"/>
+<stop offset="1.0" stop-color="#394323"/>
+</linearGradient>
+<linearGradient id="panel" x2="0" y2="1">
+<stop offset="0.0" stop-color="#373939"/>
+<stop offset="0.5" stop-color="#202325"/>
+<stop offset="1.0" stop-color="#2b2e2f"/>
+</linearGradient>
+<linearGradient id="rim" x2="0" y2="1">
+<stop offset="0.0" stop-color="#50524f"/>
+<stop offset="0.25" stop-color="#323432"/>
+<stop offset="0.5" stop-color="#242523"/>
+<stop offset="0.75" stop-color="#353634"/>
+<stop offset="1.0" stop-color="#151614"/>
+</linearGradient>
+<linearGradient id="dish" x2="0" y2="1">
+<stop offset="0.0" stop-color="#121312"/>
+<stop offset="0.5" stop-color="#191a19"/>
+<stop offset="1.0" stop-color="#222422"/>
+</linearGradient>
+<g id="case" transform="translate(-205 -89)">
+<path d="M77 62H95V50H113V44H131V50.5H149V53H188.5V112L175 134.2 160 126 143 121.5H124.5L112.5 101H95V113H77Z"
+  fill="url(#olive)" stroke="#798254" stroke-width="2" stroke-linejoin="round" paint-order="stroke"/>
+<rect x="168" y="55.5" width="18.8" height="43" rx="2" fill="url(#panel)" stroke="#111518" stroke-width=".8"/>
+<rect x="170.4" y="61.5" width="14" height="19" rx="1" fill="#111516"/>
+<path d="M173.4 71v-3.5m2 3.5v-6.5m2 6.5v-8m2 8v-5m2 5v-3" stroke="#c2d38c" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M173 84h9m-9 1.4h9m-9 1.4h9m-9 1.4h9m-9 1.4h9" stroke="#111518" stroke-width=".6"/>
+<rect x="176.4" y="93" width="2" height=".8" rx=".4" fill="#d3ec9a"/>
+<circle cx="170.4" cy="58.5" r=".7" fill="#161817" stroke="#999" stroke-width=".4"/>
+<circle cx="170.4" cy="95.5" r=".7" fill="#161817" stroke="#999" stroke-width=".4"/>
+<circle cx="184.4" cy="58.5" r=".7" fill="#161817" stroke="#999" stroke-width=".4"/>
+<circle cx="184.4" cy="95.5" r=".7" fill="#161817" stroke="#999" stroke-width=".4"/>
+</g>
+<g id="cap">
+<rect x="-8.65" y="-8.125" width="17.3" height="16.25" rx="2.2" fill="#10110e"/>
+<rect x="-7.800000000000001" y="-7.275" width="15.600000000000001" height="14.55" rx="2.2" fill="#585a57"/>
+<rect x="-7.500000000000001" y="-6.9750000000000005" width="15.000000000000002" height="13.950000000000001" rx="2.2" fill="url(#rim)"/>
+<rect x="-6.750000000000001" y="-6.2250000000000005" width="13.500000000000002" height="12.450000000000001" rx="2.2" fill="url(#dish)"/>
+</g>
+<g id="thumb">
+<rect x="-8.65" y="-12.15" width="17.3" height="24.3" rx="2.2" fill="#10110e"/>
+<rect x="-7.800000000000001" y="-11.3" width="15.600000000000001" height="22.6" rx="2.2" fill="#585a57"/>
+<rect x="-7.500000000000001" y="-11.0" width="15.000000000000002" height="22.0" rx="2.2" fill="url(#rim)"/>
+<rect x="-6.750000000000001" y="-10.25" width="13.500000000000002" height="20.5" rx="2.2" fill="url(#dish)"/>
+</g>
+</defs>
+<rect x="-144" width="100%" height="100%" rx="4" fill="#111314"/>
+<g transform="translate(0 57)">
+<g transform="rotate(9 -72 0)">
+<use xlink:href="#case" transform="scale(1 1)"/>
+<text x="-27.6" y="-11.7" font-size="2.8">ZMK</text></g>
+<g transform="rotate(-9 72 0)">
+<use xlink:href="#case" transform="scale(-1 1)"/>
+<text x="27.6" y="-11.7" font-size="2.8">MOUSE</text></g>
+<g transform="rotate(9 -72 0) translate(-119.09 -18.60) rotate(0)"><title>&amp;msc SCRL_LEFT</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">Wh←</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-101.09 -30.60) rotate(0)"><title>&amp;msc SCRL_DOWN</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">Wh↓</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-83.09 -36.60) rotate(0)"><title>&amp;msc SCRL_UP</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">Wh↑</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-65.09 -29.98) rotate(0)"><title>&amp;msc SCRL_RIGHT</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">Wh→</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-47.09 -27.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(47.09 -27.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(65.09 -29.98) rotate(0)"><title>&amp;lock_base</title>
+<use xlink:href="#cap"/>
+<text y="-0.50" font-size="4">Base</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">2×</text>
+</g>
+<g transform="rotate(-9 72 0) translate(83.09 -36.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(101.09 -30.60) rotate(0)"><title>&amp;lock_tap</title>
+<use xlink:href="#cap"/>
+<text y="-0.32" font-size="4.5">Tap</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">2×</text>
+</g>
+<g transform="rotate(-9 72 0) translate(119.09 -18.60) rotate(0)"><title>&amp;bootloader</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">Boot</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-119.09 -1.60) rotate(0)"><title>&amp;mmv MOVE_LEFT</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">←</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-101.09 -13.60) rotate(0)"><title>&amp;mmv MOVE_DOWN</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">↓</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-83.09 -19.60) rotate(0)"><title>&amp;mmv MOVE_UP</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">↑</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-65.09 -12.98) rotate(0)"><title>&amp;mmv MOVE_RIGHT</title>
+<use xlink:href="#cap"/>
+<text y="2.10" font-size="6">→</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-47.09 -10.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(47.09 -10.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(65.09 -12.98) rotate(0)"><title>&amp;kp LSHFT</title>
+<use xlink:href="#cap"/>
+<text y="1.22" font-size="3.5">Shift</text>
+</g>
+<g transform="rotate(-9 72 0) translate(83.09 -19.60) rotate(0)"><title>&amp;kp LCTRL</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">Ctrl</text>
+</g>
+<g transform="rotate(-9 72 0) translate(101.09 -13.60) rotate(0)"><title>&amp;kp LALT</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">Alt</text>
+</g>
+<g transform="rotate(-9 72 0) translate(119.09 -1.60) rotate(0)"><title>&amp;kp LGUI</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">GUI</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-119.09 15.40) rotate(0)"><title>&amp;kp HOME</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">Home</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-101.09 3.40) rotate(0)"><title>&amp;kp PG_DN</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">PgDn</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-83.09 -2.60) rotate(0)"><title>&amp;kp PG_UP</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">PgUp</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-65.09 4.02) rotate(0)"><title>&amp;kp END</title>
+<use xlink:href="#cap"/>
+<text y="1.57" font-size="4.5">End</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-47.09 6.40) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(47.09 6.40) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(65.09 4.02) rotate(0)"><title>&amp;tog MOUSE</title>
+<use xlink:href="#cap"/>
+<text y="-0.68" font-size="3.5">Mouse</text>
+<text y="4.3" font-size="3.3" fill="#c6cfae">Toggle</text>
+</g>
+<g transform="rotate(-9 72 0) translate(83.09 -2.60) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(101.09 3.40) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(119.09 15.40) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(9 -72 0) translate(-70.99 23.99) rotate(0)"><title>&amp;mkp MB3</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">Btn3</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-50.94 26.58) rotate(15)"><title>&amp;mkp MB1</title>
+<use xlink:href="#cap"/>
+<text y="1.40" font-size="4">Btn1</text>
+</g>
+<g transform="rotate(9 -72 0) translate(-30.34 29.79) rotate(30)"><title>&amp;mkp MB2</title>
+<use xlink:href="#thumb"/>
+<text y="1.40" font-size="4">Btn2</text>
+</g>
+<g transform="rotate(-9 72 0) translate(30.34 29.79) rotate(-30)"><title>&amp;none</title>
+<use xlink:href="#thumb"/>
+</g>
+<g transform="rotate(-9 72 0) translate(50.94 26.58) rotate(-15)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+<g transform="rotate(-9 72 0) translate(70.99 23.99) rotate(0)"><title>&amp;none</title>
+<use xlink:href="#cap"/>
+</g>
+</g>
+</svg>

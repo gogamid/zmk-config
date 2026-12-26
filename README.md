@@ -1,21 +1,67 @@
 # Chocofi ZMK configuration
 
-Native ZMK baseline for a 36-key Chocofi with nice!nano v2 on each half.
-Based on [Miryoku ZMK](https://github.com/manna-harbour/miryoku_zmk) (Copyright 2021–2023 Manna Harbour) and [the previous personal configuration](https://github.com/gogamid/miryoku_zmk/tree/686232375309283f9daf146d1f9a849655069bb0). No Miryoku wrapper or external behavior modules are required.
+36 keys · Colemak-DH · Eight layers · nice!nano v2 on each half
+
+![Chocofi from above: Colemak-DH with home-row modifiers and six thumb keys](docs/layers/base.svg)
+
+[Try the interactive keyboard](https://gogamid.github.io/#keyboard) · [View all layers](docs/keymap.svg) · [Download tested firmware](https://github.com/gogamid/zmk-config/releases)
 
 ## Keymap
 
-![Eight Chocofi layers, including the six thumb keys](docs/keymap.svg)
+Tap for the main label. Hold for the smaller label on Base. On the other layers, `2×` means double-tap and `Toggle` locks or unlocks the layer with one tap.
 
-[Try the interactive keyboard](https://gogamid.github.io/#keyboard) · [Download a tested firmware release](https://github.com/gogamid/zmk-config/releases)
+<details>
+<summary>Nav · Hold Space</summary>
 
-`python3 tools/keymap.py` (Python 3.10+) reads the flat binding lists in `config/corne.keymap` and writes the SVG and `docs/keymap.json` together. Add labels in `tools/keymap.py` when introducing new behaviors.
+![Navigation and Caps Word](docs/layers/nav.svg)
 
-To regenerate and stage both files automatically, run `ln -s ../../tools/pre-commit .git/hooks/pre-commit` once in a regular clone with no existing pre-commit hook. Stage keymap edits with `git add` and use `git commit` without a path list. Otherwise, run the generator manually and commit both outputs.
+</details>
+<details>
+<summary>Mouse · Hold Tab</summary>
 
-The published homepage reads the JSON from `main`. To refresh its local fallback as well, run `python3 tools/keymap.py --site ../gogamid.github.io` against a homepage checkout containing `keyboard-source.js` and commit `assets/keymap.json` there.
+![Mouse movement, wheel scrolling, navigation and clicks](docs/layers/mouse.svg)
+
+`Wh` scrolls the wheel. The left thumbs click middle, left and right.
+
+</details>
+<details>
+<summary>Media · Hold Escape</summary>
+
+![Playback, volume, Bluetooth profiles and output selection](docs/layers/media.svg)
+
+**Clear immediately forgets the selected Bluetooth pairing.**
+
+</details>
+<details>
+<summary>Num · Hold Backspace</summary>
+
+![Numeric keypad](docs/layers/num.svg)
+
+</details>
+<details>
+<summary>Sym · Hold Enter</summary>
+
+![Symbols](docs/layers/sym.svg)
+
+</details>
+<details>
+<summary>Fun · Hold Delete</summary>
+
+![Function keys](docs/layers/fun.svg)
+
+</details>
+<details>
+<summary>Tap · Plain typing</summary>
+
+![Tap layer without hold actions](docs/layers/tap.svg)
+
+Reset the keyboard to leave Tap.
+
+</details>
 
 ## Configuration
+
+Based on [Miryoku ZMK](https://github.com/manna-harbour/miryoku_zmk) (Copyright 2021–2023 Manna Harbour) and [the previous personal configuration](https://github.com/gogamid/miryoku_zmk/tree/686232375309283f9daf146d1f9a849655069bb0). No Miryoku wrapper or external behavior modules are required.
 
 - `config/corne.keymap`: all eight layers, exactly 36 physical key bindings each. Colemak-DH, flipped hands, linear Vim-style navigation, Tap, Mouse, Media, Num, Sym and Fun.
 - `config/custom_behaviors.dtsi`: 175 ms tap-preferred home-row mods and layer-taps, Base/Tap guards and Caps Word.
@@ -38,6 +84,14 @@ On Media, Z/X/C/D select Bluetooth profiles 0–3 and V toggles USB/Bluetooth ou
 ## Build and flash
 
 Use the Build ZMK firmware workflow in GitHub Actions on main. Download the firmware archive only after both halves build successfully. Flash chocofi_left.uf2 to the left controller and chocofi_right.uf2 to the right controller in UF2 bootloader mode. Keep a working copy of the old firmware. The settings-reset firmware is not built by default. If pairing fails and a reset is necessary, temporarily add a `settings_reset` shield build for `nice_nano//zmk` or follow the official ZMK split troubleshooting guide. A settings reset clears saved settings and pairings.
+
+## Updating the diagrams
+
+`python3 tools/keymap.py` (Python 3.10+) reads `config/corne.keymap` and writes the full diagram, individual layer SVGs and `docs/keymap.json`. The top view follows the [interactive keyboard’s geometry and colors](https://github.com/gogamid/gogamid.github.io/blob/main/keyboard-source.js).
+
+To regenerate and stage the outputs automatically, run `ln -s ../../tools/pre-commit .git/hooks/pre-commit` once in a regular clone with no existing pre-commit hook. Stage keymap edits with `git add` and use `git commit` without a path list. Otherwise, run the generator manually and commit the outputs.
+
+The published homepage reads the JSON from `main`. To refresh its local fallback as well, run `python3 tools/keymap.py --site ../gogamid.github.io` against a homepage checkout containing `keyboard-source.js` and commit `assets/keymap.json` there.
 
 ## Validation
 

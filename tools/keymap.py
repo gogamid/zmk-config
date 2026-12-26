@@ -64,32 +64,74 @@ def positions():
     for row in range(3):
         for col in range(10):
             i = min(col, 9-col)
-            y = (-17.6, -29.6, -35.6, -28.98, -26.6)[i]
-            yield (114.09-18*i) * (-1 if col < 5 else 1), y+17*row, 0
+            y = (-18.6, -30.6, -36.6, -29.98, -27.6)[i]
+            yield (119.09-18*i) * (-1 if col < 5 else 1), y+17*row, 0
     for col in range(6):
-        x, y, angle = [(65.99, 24.99, 0), (45.94, 27.58, 15), (25.34, 30.79, 30)][min(col, 5-col)]
+        x, y, angle = [(70.99, 23.99, 0), (50.94, 26.58, 15), (30.34, 29.79, 30)][min(col, 5-col)]
         yield (-x, y, angle) if col < 3 else (x, y, -angle)
 
 
+def definitions():
+    # Top projection of the case, controller panels and sculpted keys in
+    # gogamid.github.io/keyboard-source.js. Coordinates are in millimetres.
+    yield '<defs>'
+    for name, stops in {
+        "olive": ["61693f", "47512d", "394323"],
+        "panel": ["373939", "202325", "2b2e2f"],
+        "rim": ["50524f", "323432", "242523", "353634", "151614"],
+        "dish": ["121312", "191a19", "222422"],
+    }.items():
+        yield f'<linearGradient id="{name}" x2="0" y2="1">'
+        for i, color in enumerate(stops):
+            yield f'<stop offset="{i/(len(stops)-1)}" stop-color="#{color}"/>'
+        yield '</linearGradient>'
+    yield '''<g id="case" transform="translate(-205 -89)">
+<path d="M77 62H95V50H113V44H131V50.5H149V53H188.5V112L175 134.2 160 126 143 121.5H124.5L112.5 101H95V113H77Z"
+  fill="url(#olive)" stroke="#798254" stroke-width="2" stroke-linejoin="round" paint-order="stroke"/>
+<rect x="168" y="55.5" width="18.8" height="43" rx="2" fill="url(#panel)" stroke="#111518" stroke-width=".8"/>
+<rect x="170.4" y="61.5" width="14" height="19" rx="1" fill="#111516"/>
+<path d="M173.4 71v-3.5m2 3.5v-6.5m2 6.5v-8m2 8v-5m2 5v-3" stroke="#c2d38c" stroke-width="1.2" stroke-linecap="round"/>
+<path d="M173 84h9m-9 1.4h9m-9 1.4h9m-9 1.4h9m-9 1.4h9" stroke="#111518" stroke-width=".6"/>
+<rect x="176.4" y="93" width="2" height=".8" rx=".4" fill="#d3ec9a"/>'''
+    for x in (170.4, 184.4):
+        for y in (58.5, 95.5):
+            yield f'<circle cx="{x}" cy="{y}" r=".7" fill="#161817" stroke="#999" stroke-width=".4"/>'
+    yield '</g>'
+    for name, h in (("cap", 15.55), ("thumb", 23.6)):
+        yield f'<g id="{name}">'
+        for inset, fill in ((-.35, "#10110e"), (.5, "#585a57"), (.8, "url(#rim)"), (1.55, "url(#dish)")):
+            w, height = 16.6-2*inset, h-2*inset
+            yield f'<rect x="{-w/2}" y="{-height/2}" width="{w}" height="{height}" rx="2.2" fill="{fill}"/>'
+        yield '</g>'
+    yield '</defs>'
+
+
 def diagram(data):
-    height = 68 + 245*((len(data)+1)//2)
-    yield f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 {height}" font-family="system-ui,sans-serif" fill="#eef2ff">'
-    yield '<title>Chocofi · 36 keys</title>'
-    yield '<rect width="100%" height="100%" fill="#101620"/>'
-    yield '<text x="30" y="35" font-size="21" font-weight="bold">Chocofi</text>'
-    yield '<text x="1250" y="35" text-anchor="end" font-size="15">Lower label: hold  ·  2×: double-tap  ·  Toggle: tap once  ·  Wh: scroll</text>'
+    step = 132 if len(data) > 1 else 118
+    yield f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="-144 0 288 {step*len(data)}" font-family="Arial,sans-serif" text-anchor="middle" font-weight="600" fill="#fafbf7">'
+    yield f'<title>Chocofi · {escape(", ".join(data))}</title>'
+    yield from definitions()
+    yield '<rect x="-144" width="100%" height="100%" rx="4" fill="#111314"/>'
     for n, (name, keys) in enumerate(data.items()):
-        color = ("#91efd0", "#d0a6ff", "#63dfeb", "#87b8ff", "#ff8fc2", "#ffbd70", "#ba99ff", "#ff917e")[n % 8]
-        yield f'<g transform="translate({320+640*(n%2)} {194+245*(n//2)})">'
-        yield f'<text x="-290" y="-116" font-size="19" font-weight="600" fill="{color}">{escape(name)}</text>'
+        yield f'<g transform="translate(0 {step*n+step-61})">'
+        if len(data) > 1:
+            yield f'<text y="-57" font-size="6" fill="#bcdf8f">{escape(name)}</text>'
+        for side, title in ((1, "ZMK"), (-1, name.upper())):
+            yield f'<g transform="rotate({side*9} {-side*72} 0)">'
+            yield f'<use xlink:href="#case" transform="scale({side} 1)"/>'
+            yield f'<text x="{-side*27.6}" y="-11.7" font-size="2.8">{escape(title)}</text></g>'
         for (x, y, angle), k in zip(positions(), keys, strict=True):
+            side = 1 if x < 0 else -1
+            cap = "thumb" if abs(angle) == 30 else "cap"
             sub = {"toggle": "Toggle", "double": "2×"}.get(k.get("gesture"), k.get("hold", ""))
-            text = escape(k["label"])
-            yield f'<g transform="translate({x*2.35:.1f} {y*2.35:.1f})" text-anchor="middle"><title>{escape(k["binding"])}</title>'
-            yield f'<rect transform="rotate({angle})" x="-19.5" y="-18" width="39" height="36" rx="6" fill="#202c3c" stroke="{color}" stroke-opacity="{.55 if text else .1}"/>'
-            yield f'<text y="{0 if sub else 5}" font-size="{11 if len(k["label"])>4 else 14}">{text}</text>'
+            text = k["label"]
+            size = {1: 6, 2: 5, 3: 4.5, 4: 4}.get(len(text), 3.5)
+            yield f'<g transform="rotate({side*9} {-side*72} 0) translate({x:.2f} {y:.2f}) rotate({angle})"><title>{escape(k["binding"])}</title>'
+            yield f'<use xlink:href="#{cap}"/>'
+            if text:
+                yield f'<text y="{size*.35-(1.9 if sub else 0):.2f}" font-size="{size}">{escape(text)}</text>'
             if sub:
-                yield f'<text y="12" font-size="10" fill="{color}">{escape(sub)}</text>'
+                yield f'<text y="4.3" font-size="3.3" fill="#c6cfae">{escape(sub)}</text>'
             yield '</g>'
         yield '</g>'
     yield '</svg>'
@@ -105,6 +147,9 @@ if __name__ == "__main__":
     docs = ROOT / "docs"
     docs.mkdir(exist_ok=True)
     (docs / "keymap.svg").write_text("\n".join(diagram(data)) + "\n")
+    (docs / "layers").mkdir(exist_ok=True)
+    for name, keys in data.items():
+        (docs / "layers" / f"{name.lower()}.svg").write_text("\n".join(diagram({name: keys})) + "\n")
     payload = json.dumps(data, ensure_ascii=False, indent=2) + "\n"
     (docs / "keymap.json").write_text(payload)
     if args.site:

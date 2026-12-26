@@ -4,9 +4,9 @@ set -eu
 git diff --cached --quiet -- config/corne.keymap tools/keymap.py && exit 0
 
 # Never publish unstaged bindings or overwrite local edits to generated files.
-if ! git diff --quiet -- config/corne.keymap tools/keymap.py docs/keymap.json docs/keymap.svg; then
+if ! git diff --quiet -- config/corne.keymap tools/keymap.py docs/keymap.json docs/keymap.svg docs/layers; then
     echo "Stage or stash remaining edits to the keymap, generator and generated files first." >&2
     exit 1
 fi
 python3 tools/keymap.py
-git add -- docs/keymap.json docs/keymap.svg
+git add -- docs/keymap.json docs/keymap.svg docs/layers/*.svg
