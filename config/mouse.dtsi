@@ -2,12 +2,11 @@
 // https://github.com/manna-harbour/miryoku
 // Based on gogamid/miryoku_zmk at 686232375309283f9daf146d1f9a849655069bb0.
 
-// Cursor acceleration: quadratic ramp over 500 ms with 125 Hz updates.
+// Original Miryoku cursor ramp with ZMK's default update interval.
 &mmv {
-    acceleration-exponent = <2>;
-    time-to-max-speed-ms = <500>;
+    acceleration-exponent = <1>;
+    time-to-max-speed-ms = <600>;
     delay-ms = <0>;
-    trigger-period-ms = <8>;
 };
 
 // Scrolling uses ZMK's default speed and timing.
