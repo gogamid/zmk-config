@@ -2,9 +2,9 @@
 // https://github.com/manna-harbour/miryoku
 // Based on gogamid/miryoku_zmk at 686232375309283f9daf146d1f9a849655069bb0.
 
-// Linear cursor ramp from filterpaper/zmk-config (config/cradio.keymap).
+// Quadratic ramp for finer short movements with filterpaper's timing.
 &mmv {
-    acceleration-exponent = <1>;
+    acceleration-exponent = <2>;
     time-to-max-speed-ms = <300>;
     trigger-period-ms = <8>;
     delay-ms = <0>;
