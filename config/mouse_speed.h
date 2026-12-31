@@ -1,4 +1,4 @@
 #pragma once
 
 // Include before pointing.h to override only the maximum cursor speed.
-#define ZMK_POINTING_DEFAULT_MOVE_VAL 1500
+#define ZMK_POINTING_DEFAULT_MOVE_VAL 2300

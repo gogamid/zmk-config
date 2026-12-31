@@ -2,10 +2,11 @@
 // https://github.com/manna-harbour/miryoku
 // Based on gogamid/miryoku_zmk at 686232375309283f9daf146d1f9a849655069bb0.
 
-// Original Miryoku cursor ramp with ZMK's default update interval.
+// Linear cursor ramp from filterpaper/zmk-config (config/cradio.keymap).
 &mmv {
     acceleration-exponent = <1>;
-    time-to-max-speed-ms = <600>;
+    time-to-max-speed-ms = <300>;
+    trigger-period-ms = <8>;
     delay-ms = <0>;
 };
 
